@@ -1,0 +1,3 @@
+[submodule "01_baseline/JsonCurer"]
+	path = 01_baseline/JsonCurer
+	url = https://github.com/changevis/JsonCurer.git

@@ -1,85 +1,193 @@
 ﻿import json
 import sys
 import time
+import statistics
+import csv
 from pathlib import Path
 
-print("Starting JsonCurer baseline experiment...", flush=True)
+# Repository paths
+ROOT = Path(__file__).resolve().parents[1]
 
-ROOT = Path(__file__).resolve().parent
-
-sys.path.insert(0, str(ROOT / "backend" / "src"))
-
-from schemaSimGen import aggregated_schema
-from issueCheck import issueList
-
-DATA_DIR = ROOT / "research_data" / "synthetic_data"
-RESULT_DIR = ROOT / "research_results" / "baseline"
+JSONCURER_ROOT = ROOT / "01_baseline" / "JsonCurer"
+DATA_DIR = ROOT / "02_datasets" / "synthetic"
+RESULT_DIR = ROOT / "06_results" / "baseline_repeated"
 
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
-datasets = [
+sys.path.insert(
+    0,
+    str(JSONCURER_ROOT / "backend" / "src")
+)
+
+# Original JsonCurer algorithms
+from schemaSimGen import aggregated_schema
+from issueCheck import issueList
+
+# Experimental configuration
+DICT_SIM = 0.5
+ARRAY_SIM = 0.5
+REPETITIONS = 5
+
+DATASETS = [
     "clean_1000.json",
     "corrupted_1000.json"
 ]
 
-for filename in datasets:
+all_results = []
+summary_results = []
 
-    print("\n" + "=" * 50)
+for filename in DATASETS:
+
+    print("\n" + "=" * 60)
     print("Dataset:", filename)
 
-    path = DATA_DIR / filename
+    dataset_results = []
 
-    with open(path, "r", encoding="utf-8-sig") as f:
-        data = json.load(f)
+    for run in range(1, REPETITIONS + 1):
 
-    record_count = len(data)
-    print("Records:", record_count)
+        print(
+            f"Running experiment {run}/{REPETITIONS}",
+            flush=True
+        )
 
-    print("Generating aggregated schema...")
+        # Reload fresh data for every repetition
+        with open(
+            DATA_DIR / filename,
+            "r",
+            encoding="utf-8-sig"
+        ) as f:
+            data = json.load(f)
 
-    start = time.perf_counter()
+        record_count = len(data)
 
-    _, vis_tree = aggregated_schema(
-        data,
-        dict_sim=0.5,
-        arr_sim=0.5
-    )
+        # Schema generation
+        start = time.perf_counter()
 
-    schema_end = time.perf_counter()
+        _, vis_tree = aggregated_schema(
+            data,
+            dict_sim=DICT_SIM,
+            arr_sim=ARRAY_SIM
+        )
 
-    print("Detecting data quality issues...")
+        schema_end = time.perf_counter()
 
-    issues = issueList(vis_tree, data)
+        # Issue detection
+        issues = issueList(vis_tree, data)
 
-    end = time.perf_counter()
+        end = time.perf_counter()
 
-    result = {
+        result = {
+            "dataset": filename,
+            "run": run,
+            "records": record_count,
+            "dict_similarity": DICT_SIM,
+            "array_similarity": ARRAY_SIM,
+            "schema_time_ms": (schema_end - start) * 1000,
+            "detection_time_ms": (end - schema_end) * 1000,
+            "total_time_ms": (end - start) * 1000
+        }
+
+        dataset_results.append(result)
+        all_results.append(result)
+
+        raw_result = {
+            **result,
+            "issues": issues
+        }
+
+        output = RESULT_DIR / (
+            f"{Path(filename).stem}_run_{run}.json"
+        )
+
+        with open(output, "w", encoding="utf-8") as f:
+            json.dump(
+                raw_result,
+                f,
+                indent=2,
+                ensure_ascii=False
+            )
+
+        print(
+            "Total time:",
+            round(result["total_time_ms"], 2),
+            "ms",
+            flush=True
+        )
+
+    # Calculate descriptive statistics
+    summary = {
         "dataset": filename,
         "records": record_count,
-        "dict_similarity": 0.5,
-        "array_similarity": 0.5,
-        "schema_time_ms": (schema_end - start) * 1000,
-        "detection_time_ms": (end - schema_end) * 1000,
-        "total_time_ms": (end - start) * 1000,
-        "issues": issues
+        "repetitions": REPETITIONS
     }
 
-    output = RESULT_DIR / (
-        Path(filename).stem + "_results.json"
+    metrics = [
+        "schema_time_ms",
+        "detection_time_ms",
+        "total_time_ms"
+    ]
+
+    for metric in metrics:
+
+        values = [
+            result[metric]
+            for result in dataset_results
+        ]
+
+        summary[f"mean_{metric}"] = statistics.mean(values)
+
+        summary[f"std_{metric}"] = statistics.stdev(values)
+
+    summary_results.append(summary)
+
+# Save all individual experiment timings
+with open(
+    RESULT_DIR / "baseline_all_runs.csv",
+    "w",
+    newline="",
+    encoding="utf-8"
+) as f:
+
+    writer = csv.DictWriter(
+        f,
+        fieldnames=list(all_results[0].keys())
     )
 
-    with open(output, "w", encoding="utf-8") as f:
-        json.dump(result, f, indent=2, ensure_ascii=False)
+    writer.writeheader()
+    writer.writerows(all_results)
 
-    print("Schema time (ms):",
-          round(result["schema_time_ms"], 2))
+# Save summary statistics
+with open(
+    RESULT_DIR / "baseline_summary.csv",
+    "w",
+    newline="",
+    encoding="utf-8"
+) as f:
 
-    print("Detection time (ms):",
-          round(result["detection_time_ms"], 2))
+    writer = csv.DictWriter(
+        f,
+        fieldnames=list(summary_results[0].keys())
+    )
 
-    print("Total time (ms):",
-          round(result["total_time_ms"], 2))
+    writer.writeheader()
+    writer.writerows(summary_results)
 
-    print("Results saved:", output)
+print("\n" + "=" * 60)
+print("All baseline experiments completed.")
+print("Results saved to:", RESULT_DIR)
 
-print("\nBaseline experiments completed.")
+for summary in summary_results:
+
+    print("\nDataset:", summary["dataset"])
+
+    print(
+        "Mean total time:",
+        round(summary["mean_total_time_ms"], 2),
+        "ms"
+    )
+
+    print(
+        "Standard deviation:",
+        round(summary["std_total_time_ms"], 2),
+        "ms"
+    )
