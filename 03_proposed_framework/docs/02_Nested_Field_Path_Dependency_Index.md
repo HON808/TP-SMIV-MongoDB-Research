@@ -1,4 +1,4 @@
-﻿# Nested Field-Path Dependency Index (NFDI)
+# Nested Field-Path Dependency Index (NFDI)
 
 ## 1. Motivation
 

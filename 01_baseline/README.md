@@ -1,4 +1,4 @@
-﻿# Baseline Reproduction: JsonCurer
+# Baseline Reproduction: JsonCurer
 
 ## Original Research
 
@@ -27,7 +27,6 @@ rule selection in MongoDB.
 | JsonCurer | Original source code retained as a Git submodule |
 | run_baseline.py | Automated baseline evaluation |
 | requirements.txt | Original baseline dependencies |
-| original_source.md | Source attribution and version information |
 
 ## Reproduction Scope
 
@@ -87,3 +86,32 @@ Proposed:
 
 The original JsonCurer implementation remains subject
 to its original licensing terms.
+
+## Source Configuration and Reproducibility
+
+| Item | Configuration |
+|---|---|
+| Original repository | https://github.com/changevis/JsonCurer |
+| Upstream commit | ba735095e381b465df49e8616649c4c5f4d9f0e7 |
+| Licence | Apache License 2.0 |
+| Integration method | Git submodule |
+| Dictionary similarity | 0.5 |
+| Array similarity | 0.5 |
+| Python | 3.10.11 |
+| Dependencies | requirements.txt |
+
+The original implementation is maintained separately from the proposed framework.
+
+Complete source equivalence verification has not been established.
+
+The reproduction focuses on selected academic-case behaviour rather than all published case studies.
+
+## Reproduction Instructions
+
+Refer to the installation instructions in the main repository README.
+
+The original JsonCurer source is available through the pinned Git submodule.
+
+The automated baseline script is run_baseline.py.
+
+Recorded baseline results are retained in the 06_results directory.

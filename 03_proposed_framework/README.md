@@ -1,137 +1,140 @@
-﻿# Proposed TP-SMIV Framework
+# Proposed TP-SMIV Framework
 
-TP-SMIV stands for Two-Phase Schema-Aware Multi-Layer
-Integrity Validation.
+TP-SMIV stands for Two-Phase Schema-Aware Multi-Layer Integrity Validation.
 
-## Research Objective
+## 1. Research Objective
 
-Reduce redundant application-level integrity validation
-for nested JSON documents while preserving validation
-correctness under defined integrity policies.
+Reduce redundant integrity validation for nested JSON documents while preserving correctness under approved integrity policies.
 
-## Framework Architecture
+## 2. Framework Architecture
 
-```mermaid
+~~~mermaid
 flowchart TD
-    A[Reference JSON Documents] --> B[Aggregated Schema Extraction]
-    B --> C[Approved Schema Profiles]
-    C --> D[Schema-Aware Rule Profiling]
-    D --> E[Compiled Rule Plans]
-    E --> F[Dependency Index]
+    subgraph P1[Phase 1: Schema Preparation]
+        A[Reference JSON Documents] --> B[Aggregated Schema Extraction]
+        B --> C[Approved Schema Profiles]
+        C --> D[Schema-Aware Rule Profiling]
+        D --> E[Compiled Rule Plans]
+        E --> F[Nested Field-Path Dependency Index]
+    end
 
-    G[Document Update] --> H[Previous State Verification]
-    H --> I{Trusted State?}
-    I -->|Yes| J[Changed Field Detection]
-    I -->|No| K[Full Applicable Validation]
-    J --> L[Affected Rule Selection]
-    F --> L
-    L --> M[Incremental Validation]
-    K --> N[Validation Result]
-    M --> N
-    N --> O{Valid?}
-    O -->|Yes| P[MongoDB Enforcement]
-    O -->|No| Q[Structured Error Report]
+    subgraph P2[Phase 2: Runtime Validation]
+        G[Insert or Update Request] --> H{Trusted Previous State?}
+        H -->|No| I[Full Applicable Validation]
+        H -->|Yes| J[Changed Field Detection]
+        J --> K[Affected Rule Selection]
+        F --> K
+        K --> L[Incremental Validation]
+        I --> M{Valid?}
+        L --> M
+        M -->|Yes| N[MongoDB Native Enforcement]
+        M -->|No| O[Structured Error Report]
+    end
 
-## 5.2 SRP — Schema-Aware Rule Profiling
+    E --> I
+~~~
 
-```powershell
-Write-ResearchDoc "03_proposed_framework/docs/01_Schema_Aware_Rule_Profiling.md" @'
-# Schema-Aware Rule Profiling (SRP)
+## 3. Principal Components
 
-## 1. Motivation
+| Component | Purpose | Technical Guide |
+|---|---|---|
+| SRP | Determine applicable integrity rules | [Schema-Aware Rule Profiling](docs/01_Schema_Aware_Rule_Profiling.md) |
+| NFDI | Map changed nested fields to affected rules | [Dependency Index](docs/02_Nested_Field_Path_Dependency_Index.md) |
+| IMV | Execute affected and mandatory rules | [Incremental Validation](docs/03_Incremental_Multi_Layer_Validation.md) |
 
-Heterogeneous JSON documents may follow different
-approved structures.
+## 4. Comparative Implementations
 
-Executing or dispatching rules that do not apply
-to a document profile introduces unnecessary work.
+| Model | Description | Implementation |
+|---|---|---|
+| M3 | Full application validation | full_validator.py |
+| M3-H | Profile-aware full validation | profile_aware_full_validator.py |
+| M4 | Compiled schema-aware validation | compiled_schema_validator.py |
+| M5 | Incremental validation | incremental_validator.py |
+| M5-A | Optimized change detector | detector_optimized_validator.py |
+| M5-B | Optimized dependency index | index_optimized_validator.py |
+| M5-OPT | Combined optimization | optimized_incremental_validator.py |
 
-## 2. Objective
+The earlier schema_aware_validator.py implementation is retained for experimental reproducibility.
 
-Determine applicable integrity rules using aggregated
-schema information and approved schema profiles.
+## 5. MongoDB Integration
 
-## 3. Inputs
+Application validation is integrated with MongoDB native constraints, unique indexes, trusted-state verification and revision-based conditional writes.
 
-- Reference JSON documents.
-- Aggregated schema information.
-- Approved schema profile definitions.
-- Application-specific integrity rule registry.
+See [MongoDB Implementation](../04_mongodb/README.md).
 
-## 4. Processing
+## 6. Experimental Evidence
 
-1. Group reference documents by approved profile.
-2. Extract aggregated schemas using JsonCurer.
-3. Normalize observed nested field paths.
-4. Map observed fields to approved rule dependencies.
-5. Verify profile compatibility.
-6. Compile the applicable rule plan.
+See the [Experimental Results Guide](../06_results/README.md).
 
-Observed schema frequency does not independently
-determine whether a field is mandatory.
+## 7. Multi-Layer Integrity Rule Registry
 
-Integrity requirements are defined by approved policies.
+## Purpose
 
-## 5. Profile Definitions
+The rule registry defines application-specific
+integrity policies for nested academic documents.
 
-| Profile | Applicable Rules |
+## Integrity Rules
+
+| ID | Layer | Constraint | Status |
+|---|---|---|---|
+| R01 | Structural | secScore must be numeric | Enabled |
+| R02 | Structural | Required club field must exist | Enabled |
+| R03 | Domain | Scores must be between 0 and 100 | Enabled |
+| R04 | Semantic | Weighted score must be correct | Enabled |
+| R05 | Entity | Student identifier must be unique | Enabled |
+| R06 | Domain | Credits must be positive | Enabled |
+| R07 | Semantic | Related course arrays must have equal lengths | Enabled |
+| R08 | Referential | Course references must exist in a catalogue | Disabled |
+| R09 | Structural | Student identifier must be a string | Enabled |
+| R10 | Structural | Club must be an array | Enabled |
+
+## Weighted Score Validation
+
+The expected category weighted score is calculated as:
+
+    Weighted Score = SUM(score * credit) / SUM(credit)
+
+The stored secScore is compared with the calculated
+weighted score using the configured numerical tolerance.
+
+## Profile Constraints
+
+| ID | Constraint |
 |---|---|
-| P01 | R01 R02 R03 R04 R05 R06 R07 R09 R10 |
-| P02 | R01 R03 R04 R05 R06 R07 R09 |
-| P03 | R01 R02 R03 R04 R05 R06 R07 R09 R10 |
+| SP01 | Required profile fields |
+| SP02 | Prohibited club field |
+| SP03 | Courses object structure |
+| SP04 | Required course categories |
+| SP05 | Unexpected course categories |
 
-P02 excludes the club-related rules because its
-approved structure prohibits the club field.
+Profile constraints are evaluated separately from
+the application rule-handler execution counts.
 
-Separate profile constraints enforce this prohibition.
+## Structured Error Reporting
 
-## 6. Algorithm
+Validation reports identify information such as:
 
-    INPUT: Aggregated schema S, approved profile P
-    INPUT: Integrity rule registry R
+- Rule identifier.
+- Integrity layer.
+- Affected field path.
+- Validation message.
+- Expected value or condition.
+- Actual value.
 
-    Verify compatibility between S and P
-    Initialize applicable rule plan A
+## Implementation
 
-    FOR each enabled rule r in R:
-        IF r applies to P:
-            Map required field dependencies
-            Add r to A
-
-    RETURN compiled rule plan A
-
-## 7. Implementation Components
-
-- schema_profiler.py
+- rule_registry.py
+- validation_rules.py
+- error_report.py
 - profile_constraints.py
-- schema_rule_mapper.py
-- Aggregated schema inspection components.
-- Compiled rule-plan loading and validation components.
-- schema_profiles/compiled/
 
-## 8. Experimental Results
+## Scope Limitation
 
-| Method | Rule Dispatches | Handler Executions |
-|---|---:|---:|
-| M3-H | 9000 | 8400 |
-| M4 | 8400 | 8400 |
+The rule registry represents the academic application
+scenario used in this study.
 
-Dispatch reduction:
+Referential integrity is disabled because an
+authoritative course catalogue is not available.
 
-    (9000 - 8400) / 9000 * 100 = 6.67%
-
-The actual number of handler executions remains
-unchanged in this comparison.
-
-The heterogeneous equivalence evaluation produced
-matching results for 2000 document evaluations.
-
-## 9. Limitations
-
-Schema profiling requires approved profile definitions.
-
-Schema changes may require regeneration and
-verification of compiled rule plans.
-
-Independent schema calibration is outside the
-completed experimental scope.
+The overall_points field is not covered by a
+dedicated enabled semantic validation rule.

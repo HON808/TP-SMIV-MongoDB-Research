@@ -1,38 +1,32 @@
-﻿# Experimental Results Guide
+# Experimental Results
 
-This directory contains the experimental evidence
-supporting the TP-SMIV research framework.
+This directory contains the recorded experimental evidence supporting TP-SMIV.
 
-The results are organized into primary research
-evidence and supplementary evaluations.
+## 1. Primary Results
 
-## 1. Primary Research Results
-
-These results support the main methodology and
-Results and Discussion sections of the research report.
-
-| Experiment | Research Purpose | Result Directory |
+| Experiment | Research Purpose | Directory |
 |---|---|---|
 | JsonCurer baseline | Research gap verification | [Baseline](baseline/) |
 | Repeated baseline | Baseline profiling performance | [Repeated Baseline](baseline_repeated/) |
-| Schema-aware validation | Profile-aware rule selection | [Schema-Aware](schema_aware/) |
-| Incremental validation | Correctness and rule reduction | [Incremental Validation](incremental_validation/) |
-| Controlled ablation | Optimization component contribution | [Compiled Ablation](ablation_compiled/20261210_171201_344113/) |
-| MongoDB benchmark | Practical database performance | [End-to-End](mongodb_end_to_end/20261210_173734_321312/) |
-| Document complexity | Performance trade-offs | [Document Complexity](document_complexity/) |
+| Schema-aware validation | Applicable rule selection | [Schema-Aware](schema_aware/) |
+| Incremental validation | Correctness and rule reduction | [Incremental](incremental_validation/) |
+| Compiled ablation | Optimization contribution | [Ablation](ablation_compiled/) |
+| MongoDB end-to-end | Practical database performance | [End-to-End](mongodb_end_to_end/) |
+| Document complexity | Performance trade-offs | [Complexity](document_complexity/) |
 
-## 2. Main Result Files
+## 2. Main Report Evidence
 
 ### Baseline Evaluation
 
-- [Clean Dataset Results](baseline/clean_1000_results.json)
-- [Corrupted Dataset Results](baseline/corrupted_1000_results.json)
+- [Clean Results](baseline/clean_1000_results.json)
+- [Corrupted Results](baseline/corrupted_1000_results.json)
+- [Repeated Summary](baseline_repeated/baseline_summary.csv)
 
-### Schema-Aware Validation
+### Schema-Aware Rule Profiling
 
 - [Heterogeneous Correctness](schema_aware/heterogeneous_correctness.json)
-- [Schema-Aware Equivalence](schema_aware/heterogeneous_equivalence.json)
-- [Compiled Plan Equivalence](schema_aware/compiled_equivalence.json)
+- [Heterogeneous Equivalence](schema_aware/heterogeneous_equivalence.json)
+- [Compiled Equivalence](schema_aware/compiled_equivalence.json)
 
 ### Incremental Validation
 
@@ -41,67 +35,54 @@ Results and Discussion sections of the research report.
 
 ### Controlled Ablation
 
-- [Aggregate Results](ablation_compiled/20261210_171201_344113/aggregate_summary.csv)
-- [Per-Run Results](ablation_compiled/20261210_171201_344113/per_run_summary.csv)
-- [Experiment Configuration](ablation_compiled/20261210_171201_344113/experiment_config.json)
+- [Aggregate Summary](ablation_compiled/20261210_171201_344113/aggregate_summary.csv)
+- [Repeated Results](ablation_compiled/20261210_171201_344113/per_run_summary.csv)
 
-### MongoDB End-to-End Benchmark
+### MongoDB End-to-End Performance
 
-- [Aggregate Results](mongodb_end_to_end/20261210_173734_321312/aggregate_summary.csv)
-- [Per-Run Results](mongodb_end_to_end/20261210_173734_321312/per_run_summary.csv)
-- [Tail Latency Results](mongodb_end_to_end/20261210_173734_321312/tail_latency_summary.csv)
-- [Experiment Configuration](mongodb_end_to_end/20261210_173734_321312/experiment_config.json)
+- [Aggregate Summary](mongodb_end_to_end/20261210_173734_321312/aggregate_summary.csv)
+- [Repeated Results](mongodb_end_to_end/20261210_173734_321312/per_run_summary.csv)
+- [Tail Latency](mongodb_end_to_end/20261210_173734_321312/tail_latency_summary.csv)
 
-## 3. Supplementary Experimental Evidence
+### Document Complexity
 
-The following evaluations are retained for transparency,
-implementation verification, and further investigation.
+- [Aggregate Summary](document_complexity/20261210_175050_061640/aggregate_summary.csv)
+- [Complexity Findings](document_complexity/complexity_findings.md)
 
-They are not all required for the main research report.
+## 3. Supplementary Evidence
 
 | Directory | Purpose |
 |---|---|
 | [Native MongoDB](native_mongodb/) | Initial native validation benchmark |
-| [Full Validation](full_validation/) | Initial full validation benchmark |
-| [Optimized Validation](optimized_validation/) | Optimization development |
-| [Initial Ablation](ablation/) | Earlier controlled comparison |
-| [MongoDB Integration](mongodb_integration/) | Functional, trusted-state and concurrency tests |
-| [Array Position Sensitivity](array_position_sensitivity/) | Detailed update-position sensitivity |
-| [Detector Microbenchmark](array_detector_microbenchmark/) | Isolated change detection performance |
+| [Full Validation](full_validation/) | Initial application validation benchmark |
+| [Optimized Validation](optimized_validation/) | Optimization correctness verification |
+| [Initial Ablation](ablation/) | Earlier comparative experiment |
+| [MongoDB Integration](mongodb_integration/) | Functional and concurrency verification |
+| [Array Position](array_position_sensitivity/) | Detailed update-position sensitivity |
+| [Detector Microbenchmark](array_detector_microbenchmark/) | Isolated detector evaluation |
 
-## 4. Exploratory and Unfinished Evaluation
+Supplementary experiments are retained for transparency and reproducibility. They do not all require separate discussion in the main report.
 
-The Exploratory database scalability preparation
-directory contains controlled dataset preparation
-for collection population scalability.
+## 4. Result Interpretation
 
-Dataset preparation does not constitute a completed
-MongoDB scalability benchmark.
+- JsonCurer batch profiling latency is not directly comparable to MongoDB single-update latency.
+- Rule dispatch reduction differs from actual handler execution reduction.
+- Correctness findings apply to the tested datasets and integrity policies.
+- Repeated operations are not independent experimental repetitions.
+- Performance outliers remain in the recorded results.
+- Observed performance differences do not establish statistical significance.
+- Reduced rule execution does not guarantee reduced overall latency.
 
-No database performance claims are made from these
-preparation results.
+## 5. Unfinished Evaluation
 
-## 5. Interpretation Guidelines
+Exploratory database population scalability preparation was archived locally.
 
-- Compare latency only between compatible workloads.
-- JsonCurer batch profiling latency is not directly
-  comparable to MongoDB single-update latency.
-- Rule dispatch reduction and handler execution
-  reduction are different measurements.
-- Correctness results apply to the tested datasets
-  and controlled integrity violations.
-- Repeated operations within a benchmark are not
-  independent experimental repetitions.
-- Performance outliers are retained in the raw results.
-- Observed performance differences do not establish
-  statistical significance.
+No completed database population scalability benchmark is included.
+
+Document complexity experiments evaluate document structure and array size rather than database collection population.
 
 ## 6. Reproducibility
 
-Raw results, experiment configurations, per-run
-summaries, and implementation scripts are retained
-where available.
+Raw results, configurations, per-run summaries and implementation scripts are retained where available.
 
-Refer to the [Main Repository README](../README.md)
-for environment setup and experiment commands.
-
+See the [Main README](../README.md) for setup and execution instructions.

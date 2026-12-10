@@ -1,4 +1,4 @@
-﻿# TP-SMIV: Schema-Aware Incremental Integrity Validation in MongoDB
+# TP-SMIV: Schema-Aware Incremental Integrity Validation in MongoDB
 
 **Design and Evaluation of a Schema-Aware Incremental Integrity Validation Framework for Nested JSON Documents in MongoDB**
 
@@ -288,8 +288,6 @@ TP-SMIV-MongoDB-Research/
 |-- 06_results/
 |   Main results and supplementary evidence
 |
-|-- 07_visualisation/
-|   Research figures
 |
 |-- 08_documentation/
 |   Research documentation
@@ -456,25 +454,18 @@ implementation and evaluation.
 
 JsonCurer is retained under its original licensing terms.
 
+
 ## Detailed Research Documentation
 
 | Section | Documentation |
 |---|---|
 | Baseline Reproduction | [Baseline Guide](01_baseline/README.md) |
 | Dataset Preparation | [Dataset Guide](02_datasets/README.md) |
-| Original Dataset | [Original Data Source](02_datasets/original/README.md) |
-| Homogeneous Dataset | [Synthetic Dataset](02_datasets/synthetic/README.md) |
-| Heterogeneous Dataset | [Heterogeneous Dataset](02_datasets/heterogeneous/README.md) |
 | Proposed Framework | [Framework Guide](03_proposed_framework/README.md) |
 | Schema-Aware Rule Profiling | [SRP](03_proposed_framework/docs/01_Schema_Aware_Rule_Profiling.md) |
-| Dependency Index | [NFDI](03_proposed_framework/docs/02_Nested_Field_Path_Dependency_Index.md) |
-| Incremental Validation | [IMV](03_proposed_framework/docs/03_Incremental_Multi_Layer_Validation.md) |
-| Integrity Rules | [Rule Registry](03_proposed_framework/docs/04_Integrity_Rule_Registry.md) |
-| Optimization | [Optimization and Complexity](03_proposed_framework/docs/05_Optimization_and_Complexity.md) |
+| Nested Field-Path Dependency Index | [NFDI](03_proposed_framework/docs/02_Nested_Field_Path_Dependency_Index.md) |
+| Incremental Multi-Layer Validation | [IMV](03_proposed_framework/docs/03_Incremental_Multi_Layer_Validation.md) |
 | MongoDB Implementation | [Database Guide](04_mongodb/README.md) |
 | Experimental Procedure | [Experiment Guide](05_experiments/README.md) |
 | Experimental Results | [Results Guide](06_results/README.md) |
-| Research Figures | [Visualisation Guide](07_visualisation/README.md) |
-| Research Documentation | [Documentation Guide](08_documentation/README.md) |
-| Complete File Inventory | [File Index](FILE_INDEX.md) |
-
+| Experimental Environment | [Environment](08_documentation/experimental_environment.md) |

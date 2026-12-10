@@ -1,4 +1,4 @@
-﻿# MongoDB Implementation
+# MongoDB Implementation
 
 ## Purpose
 
@@ -35,8 +35,7 @@ experimental outputs.
 
 ## Integrated Validation
 
-See [MongoDB Integration](docs/MongoDB_Integration.md)
-for trusted state verification and concurrency control.
+The integration architecture is described below.
 
 ## Database Environment
 
@@ -53,3 +52,53 @@ Database setup and benchmark scripts may recreate
 experimental collections.
 
 Do not execute them against production databases.
+
+
+## Integrated Validation Architecture
+
+~~~mermaid
+flowchart TD
+    A[Update Request] --> B[Retrieve Previous Document]
+    B --> C[Verify Revision and Trusted State]
+    C --> D[Full or Incremental Validation]
+    D --> E{Valid?}
+    E -->|No| F[Reject Request]
+    E -->|Yes| G[Generate Validation Token]
+    G --> H[Revision-Conditional Write]
+    H --> I[MongoDB Native Constraints]
+    I --> J[Database Write Result]
+~~~
+
+## Trusted Validation State
+
+HMAC-based validation tokens verify the integrity of previously validated document states.
+
+If the previous state cannot be trusted, the application performs full applicable validation.
+
+The mechanism assumes controlled database writers and secure secret management. It is not a complete authorization or replay-prevention mechanism.
+
+## Concurrency Control
+
+Revision-based conditional writes prevent stale updates from silently overwriting newer document versions.
+
+## Native Integrity Enforcement
+
+MongoDB native schema constraints, query expressions and unique indexes remain active during integrated application validation.
+
+## Integration Components
+
+| Component | Source File |
+|---|---|
+| Integrated adapter | ../03_proposed_framework/integrated_mongodb_adapter.py |
+| Trusted state | ../03_proposed_framework/trusted_validation_state.py |
+| Native heterogeneous validation | heterogeneous_native_validator.py |
+| Concurrency tests | ../03_proposed_framework/test_concurrency.py |
+
+## Experimental Evidence
+
+- [MongoDB Integration Tests](../06_results/mongodb_integration/)
+- [End-to-End Benchmark](../06_results/mongodb_end_to_end/)
+
+The evaluated implementation uses a local standalone MongoDB deployment.
+
+Distributed database behaviour is outside the completed experimental scope.
