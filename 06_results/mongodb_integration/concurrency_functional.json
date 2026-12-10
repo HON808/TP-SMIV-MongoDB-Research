@@ -1,0 +1,1745 @@
+{
+  "run_id": "20261210_173126_714648",
+  "models": [
+    "M3-H",
+    "M4",
+    "M5",
+    "M5-A",
+    "M5-B",
+    "M5-OPT"
+  ],
+  "race_repetitions": 10,
+  "total_tests": 138,
+  "passed": 138,
+  "failed": 0,
+  "tests": [
+    {
+      "model": "M3-H",
+      "test": "Revision race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "DATABASE_DUPLICATE"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "DATABASE_DUPLICATE"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Revision race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Uniqueness race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Direct invalid semantic write",
+      "passed": true,
+      "actual": "Native semantic enforcement"
+    },
+    {
+      "model": "M3-H",
+      "test": "Direct invalid structural write",
+      "passed": true,
+      "actual": "Native structural enforcement"
+    },
+    {
+      "model": "M3-H",
+      "test": "Direct duplicate write",
+      "passed": true,
+      "actual": "Native unique index enforcement"
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Revision race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Uniqueness race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Direct invalid semantic write",
+      "passed": true,
+      "actual": "Native semantic enforcement"
+    },
+    {
+      "model": "M4",
+      "test": "Direct invalid structural write",
+      "passed": true,
+      "actual": "Native structural enforcement"
+    },
+    {
+      "model": "M4",
+      "test": "Direct duplicate write",
+      "passed": true,
+      "actual": "Native unique index enforcement"
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "DATABASE_DUPLICATE"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Revision race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Uniqueness race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Direct invalid semantic write",
+      "passed": true,
+      "actual": "Native semantic enforcement"
+    },
+    {
+      "model": "M5",
+      "test": "Direct invalid structural write",
+      "passed": true,
+      "actual": "Native structural enforcement"
+    },
+    {
+      "model": "M5",
+      "test": "Direct duplicate write",
+      "passed": true,
+      "actual": "Native unique index enforcement"
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "DATABASE_DUPLICATE"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Revision race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Uniqueness race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Direct invalid semantic write",
+      "passed": true,
+      "actual": "Native semantic enforcement"
+    },
+    {
+      "model": "M5-A",
+      "test": "Direct invalid structural write",
+      "passed": true,
+      "actual": "Native structural enforcement"
+    },
+    {
+      "model": "M5-A",
+      "test": "Direct duplicate write",
+      "passed": true,
+      "actual": "Native unique index enforcement"
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "DATABASE_DUPLICATE"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Revision race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Uniqueness race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Direct invalid semantic write",
+      "passed": true,
+      "actual": "Native semantic enforcement"
+    },
+    {
+      "model": "M5-B",
+      "test": "Direct invalid structural write",
+      "passed": true,
+      "actual": "Native structural enforcement"
+    },
+    {
+      "model": "M5-B",
+      "test": "Direct duplicate write",
+      "passed": true,
+      "actual": "Native unique index enforcement"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 1",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "DATABASE_DUPLICATE"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 2",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 3",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "DATABASE_DUPLICATE"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 4",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 5",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 6",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 7",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 8",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "REVISION_CONFLICT",
+          "ACCEPTED"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 9",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "DATABASE_DUPLICATE"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Revision race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "ACCEPTED",
+          "REVISION_CONFLICT"
+        ],
+        "final_revision": 2,
+        "trusted": true,
+        "correct_payload": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Uniqueness race 10",
+      "passed": true,
+      "actual": {
+        "statuses": [
+          "DATABASE_DUPLICATE",
+          "ACCEPTED"
+        ],
+        "matching_student_ids": 1,
+        "correct_storage": true
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Direct invalid semantic write",
+      "passed": true,
+      "actual": "Native semantic enforcement"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Direct invalid structural write",
+      "passed": true,
+      "actual": "Native structural enforcement"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Direct duplicate write",
+      "passed": true,
+      "actual": "Native unique index enforcement"
+    }
+  ]
+}
