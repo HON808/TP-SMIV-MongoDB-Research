@@ -1,0 +1,299 @@
+[
+  {
+    "test": "Club change",
+    "profile": "P01",
+    "changed_paths": [
+      "club"
+    ],
+    "expected_rules": [
+      "R02",
+      "R10"
+    ],
+    "actual_rules": [
+      "R02",
+      "R10"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Scores change",
+    "profile": "P01",
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).scores"
+    ],
+    "expected_rules": [
+      "R03",
+      "R04",
+      "R07"
+    ],
+    "actual_rules": [
+      "R03",
+      "R04",
+      "R07"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Credits change",
+    "profile": "P01",
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).credits"
+    ],
+    "expected_rules": [
+      "R04",
+      "R06",
+      "R07"
+    ],
+    "actual_rules": [
+      "R04",
+      "R06",
+      "R07"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Weighted score change",
+    "profile": "P01",
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).secScore"
+    ],
+    "expected_rules": [
+      "R01",
+      "R04"
+    ],
+    "actual_rules": [
+      "R01",
+      "R04"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Student ID change",
+    "profile": "P01",
+    "changed_paths": [
+      "studentId"
+    ],
+    "expected_rules": [
+      "R05",
+      "R09"
+    ],
+    "actual_rules": [
+      "R05",
+      "R09"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Course names change",
+    "profile": "P01",
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).courseNames"
+    ],
+    "expected_rules": [
+      "R07"
+    ],
+    "actual_rules": [
+      "R07"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Entire category change",
+    "profile": "P01",
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation)"
+    ],
+    "expected_rules": [
+      "R01",
+      "R03",
+      "R04",
+      "R06",
+      "R07"
+    ],
+    "actual_rules": [
+      "R01",
+      "R03",
+      "R04",
+      "R06",
+      "R07"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Entire courses change",
+    "profile": "P01",
+    "changed_paths": [
+      "courses"
+    ],
+    "expected_rules": [
+      "R01",
+      "R03",
+      "R04",
+      "R06",
+      "R07"
+    ],
+    "actual_rules": [
+      "R01",
+      "R03",
+      "R04",
+      "R06",
+      "R07"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Multiple field changes",
+    "profile": "P01",
+    "changed_paths": [
+      "club",
+      "courses.public compulsory course(Moral Cultivation).scores"
+    ],
+    "expected_rules": [
+      "R02",
+      "R03",
+      "R04",
+      "R07",
+      "R10"
+    ],
+    "actual_rules": [
+      "R02",
+      "R03",
+      "R04",
+      "R07",
+      "R10"
+    ],
+    "passed": true
+  },
+  {
+    "test": "No changes",
+    "profile": "P01",
+    "changed_paths": [],
+    "expected_rules": [],
+    "actual_rules": [],
+    "passed": true
+  },
+  {
+    "test": "Root replacement",
+    "profile": "P01",
+    "changed_paths": [
+      "$ROOT"
+    ],
+    "expected_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "actual_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "passed": true
+  },
+  {
+    "test": "P02 club change",
+    "profile": "P02",
+    "changed_paths": [
+      "club"
+    ],
+    "expected_rules": [],
+    "actual_rules": [],
+    "passed": true
+  },
+  {
+    "test": "P03 score change",
+    "profile": "P03",
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).scores"
+    ],
+    "expected_rules": [
+      "R03",
+      "R04",
+      "R07"
+    ],
+    "actual_rules": [
+      "R03",
+      "R04",
+      "R07"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Missing field",
+    "expected_paths": [
+      "club"
+    ],
+    "actual_paths": [
+      "club"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Null versus missing",
+    "expected_paths": [
+      "club"
+    ],
+    "actual_paths": [
+      "club"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Array element change",
+    "expected_paths": [
+      "scores"
+    ],
+    "actual_paths": [
+      "scores"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Array length change",
+    "expected_paths": [
+      "scores"
+    ],
+    "actual_paths": [
+      "scores"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Type change",
+    "expected_paths": [
+      "score"
+    ],
+    "actual_paths": [
+      "score"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Boolean versus number",
+    "expected_paths": [
+      "score"
+    ],
+    "actual_paths": [
+      "score"
+    ],
+    "passed": true
+  },
+  {
+    "test": "Identical documents",
+    "expected_paths": [],
+    "actual_paths": [],
+    "passed": true
+  }
+]
