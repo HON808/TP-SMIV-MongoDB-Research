@@ -1,0 +1,637 @@
+[
+  {
+    "test": "Valid club update",
+    "profile_id": "P01",
+    "expected_valid": true,
+    "actual_valid": true,
+    "expected_rules": [
+      "R02",
+      "R05",
+      "R10"
+    ],
+    "executed_rules": [
+      "R02",
+      "R05",
+      "R10"
+    ],
+    "changed_paths": [
+      "club"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 66.66666666666667,
+    "violations": [],
+    "passed": true
+  },
+  {
+    "test": "Invalid club type",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R02",
+      "R05",
+      "R10"
+    ],
+    "executed_rules": [
+      "R02",
+      "R05",
+      "R10"
+    ],
+    "changed_paths": [
+      "club"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 66.66666666666667,
+    "violations": [
+      {
+        "rule_id": "R10",
+        "layer": "Structural",
+        "field_path": "club",
+        "message": "Invalid club data type",
+        "expected": "Array of strings",
+        "actual": "sports"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Missing required club",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R02",
+      "R05",
+      "R10"
+    ],
+    "executed_rules": [
+      "R02",
+      "R05",
+      "R10"
+    ],
+    "changed_paths": [
+      "club"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 66.66666666666667,
+    "violations": [
+      {
+        "rule_id": "SP01",
+        "layer": "Schema",
+        "field_path": "club",
+        "message": "Required profile field missing",
+        "expected": "Field must exist",
+        "actual": null
+      },
+      {
+        "rule_id": "R02",
+        "layer": "Structural",
+        "field_path": "club",
+        "message": "Required field is missing",
+        "expected": "Field must exist",
+        "actual": null
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Incorrect weighted average",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R01",
+      "R04",
+      "R05"
+    ],
+    "executed_rules": [
+      "R01",
+      "R04",
+      "R05"
+    ],
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).secScore"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 66.66666666666667,
+    "violations": [
+      {
+        "rule_id": "R04",
+        "layer": "Semantic",
+        "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+        "message": "Incorrect weighted average",
+        "expected": 70.88888888888889,
+        "actual": 60.888888888888886
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Score outside valid domain",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R03",
+      "R04",
+      "R05",
+      "R07"
+    ],
+    "executed_rules": [
+      "R03",
+      "R04",
+      "R05",
+      "R07"
+    ],
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).scores"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 55.55555555555556,
+    "violations": [
+      {
+        "rule_id": "R03",
+        "layer": "Domain",
+        "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+        "message": "Score outside valid domain",
+        "expected": "Numeric value between 0 and 100",
+        "actual": 105
+      },
+      {
+        "rule_id": "R04",
+        "layer": "Semantic",
+        "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+        "message": "Incorrect weighted average",
+        "expected": 76.88888888888889,
+        "actual": 70.88888888888889
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Invalid credit",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R04",
+      "R05",
+      "R06",
+      "R07"
+    ],
+    "executed_rules": [
+      "R04",
+      "R05",
+      "R06",
+      "R07"
+    ],
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).credits"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 55.55555555555556,
+    "violations": [
+      {
+        "rule_id": "R04",
+        "layer": "Semantic",
+        "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+        "message": "Incorrect weighted average",
+        "expected": 68.85714285714286,
+        "actual": 70.88888888888889
+      },
+      {
+        "rule_id": "R06",
+        "layer": "Domain",
+        "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+        "message": "Credit must be positive",
+        "expected": "Numeric value greater than zero",
+        "actual": 0
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Mismatched array lengths",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R05",
+      "R07"
+    ],
+    "executed_rules": [
+      "R05",
+      "R07"
+    ],
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation).courseNames"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 77.77777777777779,
+    "violations": [
+      {
+        "rule_id": "R07",
+        "layer": "Semantic",
+        "field_path": "courses.public compulsory course(Moral Cultivation)",
+        "message": "Related array lengths do not match",
+        "expected": "Equal non-zero array lengths",
+        "actual": [
+          3,
+          3,
+          2
+        ]
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Duplicate student ID",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R05",
+      "R09"
+    ],
+    "executed_rules": [
+      "R05",
+      "R09"
+    ],
+    "changed_paths": [
+      "studentId"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 77.77777777777779,
+    "violations": [
+      {
+        "rule_id": "R05",
+        "layer": "Entity",
+        "field_path": "studentId",
+        "message": "Duplicate student identifier",
+        "expected": "Unique student ID",
+        "actual": "DUPLICATE"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Invalid student ID type",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R05",
+      "R09"
+    ],
+    "executed_rules": [
+      "R05",
+      "R09"
+    ],
+    "changed_paths": [
+      "studentId"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 77.77777777777779,
+    "violations": [
+      {
+        "rule_id": "R09",
+        "layer": "Structural",
+        "field_path": "studentId",
+        "message": "Invalid student ID type",
+        "expected": "String",
+        "actual": 12345
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "No document changes",
+    "profile_id": "P01",
+    "expected_valid": true,
+    "actual_valid": true,
+    "expected_rules": [
+      "R05"
+    ],
+    "executed_rules": [
+      "R05"
+    ],
+    "changed_paths": [],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 88.88888888888889,
+    "violations": [],
+    "passed": true
+  },
+  {
+    "test": "External uniqueness state changed",
+    "profile_id": "P01",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R05"
+    ],
+    "executed_rules": [
+      "R05"
+    ],
+    "changed_paths": [],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 88.88888888888889,
+    "violations": [
+      {
+        "rule_id": "R05",
+        "layer": "Entity",
+        "field_path": "studentId",
+        "message": "Duplicate student identifier",
+        "expected": "Unique student ID",
+        "actual": "SYN0000005"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Unmapped field update",
+    "profile_id": "P01",
+    "expected_valid": true,
+    "actual_valid": true,
+    "expected_rules": [
+      "R05"
+    ],
+    "executed_rules": [
+      "R05"
+    ],
+    "changed_paths": [
+      "birth_year"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 88.88888888888889,
+    "violations": [],
+    "passed": true
+  },
+  {
+    "test": "Forbidden club in P02",
+    "profile_id": "P02",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R05"
+    ],
+    "executed_rules": [
+      "R05"
+    ],
+    "changed_paths": [
+      "club"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 85.71428571428572,
+    "violations": [
+      {
+        "rule_id": "SP02",
+        "layer": "Schema",
+        "field_path": "club",
+        "message": "Field not permitted by profile",
+        "expected": "Field must be absent",
+        "actual": [
+          "sports"
+        ]
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Missing course category in P03",
+    "profile_id": "P03",
+    "expected_valid": false,
+    "actual_valid": false,
+    "expected_rules": [
+      "R01",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07"
+    ],
+    "executed_rules": [
+      "R01",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07"
+    ],
+    "changed_paths": [
+      "courses.public compulsory course(Moral Cultivation)"
+    ],
+    "mode": "incremental",
+    "fallback_reason": null,
+    "full_equivalence": true,
+    "rule_reduction_percent": 33.333333333333336,
+    "violations": [
+      {
+        "rule_id": "SP04",
+        "layer": "Schema",
+        "field_path": "courses.public compulsory course(Moral Cultivation)",
+        "message": "Required course category missing",
+        "expected": "Course category must exist",
+        "actual": null
+      },
+      {
+        "rule_id": "R01",
+        "layer": "Structural",
+        "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+        "message": "Section score must be numeric",
+        "expected": "Finite numeric value",
+        "actual": null
+      },
+      {
+        "rule_id": "R03",
+        "layer": "Domain",
+        "field_path": "courses.public compulsory course(Moral Cultivation).scores",
+        "message": "Invalid score array",
+        "expected": "Non-empty numeric array",
+        "actual": null
+      },
+      {
+        "rule_id": "R06",
+        "layer": "Domain",
+        "field_path": "courses.public compulsory course(Moral Cultivation).credits",
+        "message": "Invalid credit array",
+        "expected": "Non-empty numeric array",
+        "actual": null
+      },
+      {
+        "rule_id": "R07",
+        "layer": "Semantic",
+        "field_path": "courses.public compulsory course(Moral Cultivation)",
+        "message": "Course section missing or malformed",
+        "expected": "Course object",
+        "actual": null
+      }
+    ],
+    "passed": true
+  },
+  {
+    "test": "Unknown old document validity",
+    "profile_id": "P01",
+    "expected_valid": true,
+    "actual_valid": true,
+    "expected_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "executed_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "changed_paths": [],
+    "mode": "full_fallback",
+    "fallback_reason": "Old document validity unknown",
+    "full_equivalence": true,
+    "rule_reduction_percent": 0.0,
+    "violations": [],
+    "passed": true
+  },
+  {
+    "test": "Changed validation policy",
+    "profile_id": "P01",
+    "expected_valid": true,
+    "actual_valid": true,
+    "expected_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "executed_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "changed_paths": [],
+    "mode": "full_fallback",
+    "fallback_reason": "Policy changed or unknown",
+    "full_equivalence": true,
+    "rule_reduction_percent": 0.0,
+    "violations": [],
+    "passed": true
+  },
+  {
+    "test": "Changed schema profile",
+    "profile_id": "P01",
+    "expected_valid": true,
+    "actual_valid": true,
+    "expected_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "executed_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "changed_paths": [],
+    "mode": "full_fallback",
+    "fallback_reason": "Profile changed or unknown",
+    "full_equivalence": true,
+    "rule_reduction_percent": 0.0,
+    "violations": [],
+    "passed": true
+  },
+  {
+    "test": "Missing old document",
+    "profile_id": "P01",
+    "expected_valid": true,
+    "actual_valid": true,
+    "expected_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "executed_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R09",
+      "R10"
+    ],
+    "changed_paths": [],
+    "mode": "full_fallback",
+    "fallback_reason": "Missing trusted old document",
+    "full_equivalence": true,
+    "rule_reduction_percent": 0.0,
+    "violations": [],
+    "passed": true
+  }
+]
