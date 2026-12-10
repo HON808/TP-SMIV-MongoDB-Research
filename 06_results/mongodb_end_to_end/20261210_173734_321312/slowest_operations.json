@@ -1,0 +1,1332 @@
+[
+  {
+    "model": "M2-H",
+    "repetition": 4,
+    "position": 395,
+    "record_index": 39,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 575.7413999963319,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 574.4689999992261,
+    "timing_ms": {
+      "read": 1.0147000139113516,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 574.4689999992261,
+      "end_to_end": 575.7125000091037
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 3,
+    "position": 44,
+    "record_index": 642,
+    "group": "invalid_updates",
+    "operation": "R07",
+    "external_latency_ms": 38.50789999705739,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 33.87509999447502,
+    "timing_ms": {
+      "read": 33.87509999447502,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 4.4135999924037606,
+      "end_to_end": 38.5039999964647
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 5,
+    "position": 777,
+    "record_index": 471,
+    "group": "valid_updates",
+    "operation": "club",
+    "external_latency_ms": 37.54410000692587,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 22.542899998370558,
+    "timing_ms": {
+      "read": 22.542899998370558,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 14.767599990591407,
+      "end_to_end": 37.518099998123944
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 4,
+    "position": 159,
+    "record_index": 153,
+    "group": "valid_updates",
+    "operation": "credits",
+    "external_latency_ms": 34.461400005966425,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 30.215699996915646,
+    "timing_ms": {
+      "read": 30.215699996915646,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 4.043799999635667,
+      "end_to_end": 34.43390000029467
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 3,
+    "position": 657,
+    "record_index": 809,
+    "group": "valid_updates",
+    "operation": "student_id",
+    "external_latency_ms": 34.185200012871064,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 28.76839999225922,
+    "timing_ms": {
+      "read": 5.270599998766556,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 28.76839999225922,
+      "end_to_end": 34.164099997724406
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 2,
+    "position": 16,
+    "record_index": 791,
+    "group": "invalid_updates",
+    "operation": "R04",
+    "external_latency_ms": 34.12509999179747,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 17.75679999263957,
+    "timing_ms": {
+      "read": 16.223800004809164,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 17.75679999263957,
+      "end_to_end": 34.11779999441933
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 5,
+    "position": 800,
+    "record_index": 735,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 27.778600007877685,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 18.406300005153753,
+    "timing_ms": {
+      "read": 9.12370000150986,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 18.406300005153753,
+      "end_to_end": 27.743500002543442
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 2,
+    "position": 79,
+    "record_index": 601,
+    "group": "invalid_updates",
+    "operation": "R04",
+    "external_latency_ms": 22.826400003395975,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 19.781299997703172,
+    "timing_ms": {
+      "read": 2.8206000133650377,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 19.781299997703172,
+      "end_to_end": 22.81950000906363
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 3,
+    "position": 637,
+    "record_index": 365,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 20.003300000098534,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 14.268099999753758,
+    "timing_ms": {
+      "read": 14.268099999753758,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 5.593900001258589,
+      "end_to_end": 19.983699996373616
+    }
+  },
+  {
+    "model": "M2-H",
+    "repetition": 4,
+    "position": 178,
+    "record_index": 97,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 19.843300004140474,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 13.354299997445196,
+    "timing_ms": {
+      "read": 13.354299997445196,
+      "trust_verification": 0.0,
+      "validation": 0.0,
+      "token_issuance": 0.0,
+      "database_write": 6.289199998718686,
+      "end_to_end": 19.817599997622892
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 5,
+    "position": 577,
+    "record_index": 143,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 2570.4174999991665,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 2560.3180000034627,
+    "timing_ms": {
+      "read": 0.901399995200336,
+      "trust_verification": 0.5824000108987093,
+      "validation": 2560.3180000034627,
+      "token_issuance": 0.45539998973254114,
+      "database_write": 7.985400006873533,
+      "end_to_end": 2570.3801000054227
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 2,
+    "position": 740,
+    "record_index": 388,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 184.99819999851752,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 71.24619999376591,
+    "timing_ms": {
+      "read": 44.635600002948195,
+      "trust_verification": 0.5209999944781885,
+      "validation": 71.24619999376591,
+      "token_issuance": 0.6566999945789576,
+      "database_write": 67.66559999960009,
+      "end_to_end": 184.95580001035705
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 2,
+    "position": 739,
+    "record_index": 286,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 97.65570001036394,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 37.11900000052992,
+    "timing_ms": {
+      "read": 29.24699999857694,
+      "trust_verification": 0.4997000069124624,
+      "validation": 29.896499996539205,
+      "token_issuance": 0.6262999959290028,
+      "database_write": 37.11900000052992,
+      "end_to_end": 97.61590001289733
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 2,
+    "position": 745,
+    "record_index": 426,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 88.05069999652915,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 74.0661000018008,
+    "timing_ms": {
+      "read": 1.3121000083629042,
+      "trust_verification": 0.44750000233761966,
+      "validation": 74.0661000018008,
+      "token_issuance": 0.6652000010944903,
+      "database_write": 11.30830000329297,
+      "end_to_end": 88.01300000050105
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 2,
+    "position": 694,
+    "record_index": 555,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 45.70849999436177,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 29.180799989262596,
+    "timing_ms": {
+      "read": 1.5528999938396737,
+      "trust_verification": 0.43649999133776873,
+      "validation": 13.705699995625764,
+      "token_issuance": 0.5798999918624759,
+      "database_write": 29.180799989262596,
+      "end_to_end": 45.64850000315346
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 5,
+    "position": 598,
+    "record_index": 393,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 36.365799998748116,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 24.99619999434799,
+    "timing_ms": {
+      "read": 0.989399995887652,
+      "trust_verification": 0.3449000068940222,
+      "validation": 24.99619999434799,
+      "token_issuance": 0.4667000030167401,
+      "database_write": 9.364799989270978,
+      "end_to_end": 36.32830000424292
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 5,
+    "position": 379,
+    "record_index": 338,
+    "group": "valid_updates",
+    "operation": "club",
+    "external_latency_ms": 33.62330001255032,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 25.903899993863888,
+    "timing_ms": {
+      "read": 25.903899993863888,
+      "trust_verification": 0.42729999404400587,
+      "validation": 2.1696999901905656,
+      "token_issuance": 0.5473000055644661,
+      "database_write": 4.377199991722591,
+      "end_to_end": 33.58770000340883
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 1,
+    "position": 583,
+    "record_index": 776,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 32.83480000391137,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 23.551000005682,
+    "timing_ms": {
+      "read": 23.551000005682,
+      "trust_verification": 0.4380000027595088,
+      "validation": 5.316299997502938,
+      "token_issuance": 0.6393000076059252,
+      "database_write": 1.7967000021599233,
+      "end_to_end": 32.8012999962084
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 1,
+    "position": 594,
+    "record_index": 625,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 31.971300006262027,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 19.047699999646284,
+    "timing_ms": {
+      "read": 5.6613000051584095,
+      "trust_verification": 0.47620000259485096,
+      "validation": 6.010700002661906,
+      "token_issuance": 0.5651999963447452,
+      "database_write": 19.047699999646284,
+      "end_to_end": 31.93660000397358
+    }
+  },
+  {
+    "model": "M3-H",
+    "repetition": 5,
+    "position": 392,
+    "record_index": 197,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 31.8258000042988,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 13.100399999530055,
+    "timing_ms": {
+      "read": 10.351700009778142,
+      "trust_verification": 0.5013000045437366,
+      "validation": 13.100399999530055,
+      "token_issuance": 0.6216000037966296,
+      "database_write": 7.015099996351637,
+      "end_to_end": 31.780999997863546
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 4,
+    "position": 141,
+    "record_index": 982,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 2465.4277000081493,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 2462.2995000099763,
+    "timing_ms": {
+      "read": 0.7962999952724203,
+      "trust_verification": 0.3625999961514026,
+      "validation": 1.3814999983878806,
+      "token_issuance": 0.381799996830523,
+      "database_write": 2462.2995000099763,
+      "end_to_end": 2465.3909000044223
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 5,
+    "position": 580,
+    "record_index": 213,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 37.03019999375101,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 15.636199997970834,
+    "timing_ms": {
+      "read": 15.636199997970834,
+      "trust_verification": 0.4609000025084242,
+      "validation": 9.616800001822412,
+      "token_issuance": 0.7729999924777076,
+      "database_write": 10.308099997928366,
+      "end_to_end": 36.9868999987375
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 3,
+    "position": 194,
+    "record_index": 48,
+    "group": "valid_updates",
+    "operation": "credits",
+    "external_latency_ms": 36.48090000206139,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 14.207999993232079,
+    "timing_ms": {
+      "read": 8.72969999909401,
+      "trust_verification": 0.28500000189524144,
+      "validation": 12.77000000118278,
+      "token_issuance": 0.3404000017326325,
+      "database_write": 14.207999993232079,
+      "end_to_end": 36.45499999402091
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 1,
+    "position": 735,
+    "record_index": 555,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 36.331900002551265,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 33.693800010951236,
+    "timing_ms": {
+      "read": 0.4960999940522015,
+      "trust_verification": 0.3117000014754012,
+      "validation": 1.1596999975154176,
+      "token_issuance": 0.487299999804236,
+      "database_write": 33.693800010951236,
+      "end_to_end": 36.2977999902796
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 5,
+    "position": 568,
+    "record_index": 994,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 34.83309999865014,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 27.816900008474477,
+    "timing_ms": {
+      "read": 27.816900008474477,
+      "trust_verification": 0.44889999844599515,
+      "validation": 3.7291000044206157,
+      "token_issuance": 0.5505000008270144,
+      "database_write": 2.0504999993136153,
+      "end_to_end": 34.78909999830648
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 3,
+    "position": 996,
+    "record_index": 331,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 34.31540000019595,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 20.67370001168456,
+    "timing_ms": {
+      "read": 1.2953000114066526,
+      "trust_verification": 0.4470999992918223,
+      "validation": 11.041100005968474,
+      "token_issuance": 0.6205999961821362,
+      "database_write": 20.67370001168456,
+      "end_to_end": 34.268000003066845
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 3,
+    "position": 186,
+    "record_index": 211,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 31.388899995363317,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 27.26519999851007,
+    "timing_ms": {
+      "read": 1.4844999968772754,
+      "trust_verification": 0.41510000301059335,
+      "validation": 1.5121000033104792,
+      "token_issuance": 0.5128999910084531,
+      "database_write": 27.26519999851007,
+      "end_to_end": 31.355600003735162
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 4,
+    "position": 836,
+    "record_index": 942,
+    "group": "valid_updates",
+    "operation": "credits",
+    "external_latency_ms": 29.373199999099597,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 20.493200005148537,
+    "timing_ms": {
+      "read": 1.331799998297356,
+      "trust_verification": 0.6885000038892031,
+      "validation": 20.493200005148537,
+      "token_issuance": 0.542300011147745,
+      "database_write": 6.104100000811741,
+      "end_to_end": 29.3357000045944
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 5,
+    "position": 579,
+    "record_index": 624,
+    "group": "valid_updates",
+    "operation": "club",
+    "external_latency_ms": 27.230599996983074,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 12.726700006169267,
+    "timing_ms": {
+      "read": 1.1480000102892518,
+      "trust_verification": 0.41170000622514635,
+      "validation": 12.151900009484962,
+      "token_issuance": 0.5670000100508332,
+      "database_write": 12.726700006169267,
+      "end_to_end": 27.196700000786223
+    }
+  },
+  {
+    "model": "M4",
+    "repetition": 4,
+    "position": 158,
+    "record_index": 774,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 25.592799996957183,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 21.79860000615008,
+    "timing_ms": {
+      "read": 0.5434999911813065,
+      "trust_verification": 0.3138999891234562,
+      "validation": 1.801500009605661,
+      "token_issuance": 0.970599998254329,
+      "database_write": 21.79860000615008,
+      "end_to_end": 25.558199995430186
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 1,
+    "position": 134,
+    "record_index": 685,
+    "group": "valid_updates",
+    "operation": "club",
+    "external_latency_ms": 63.80520001403056,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 36.57009999733418,
+    "timing_ms": {
+      "read": 36.57009999733418,
+      "trust_verification": 0.27400000544730574,
+      "validation": 15.644599989173003,
+      "token_issuance": 0.36980000732000917,
+      "database_write": 10.795200010761619,
+      "end_to_end": 63.77160000556614
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 1,
+    "position": 906,
+    "record_index": 302,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 51.34619999444112,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 26.57089999411255,
+    "timing_ms": {
+      "read": 10.376999998698011,
+      "trust_verification": 0.4820000031031668,
+      "validation": 26.57089999411255,
+      "token_issuance": 0.6742999976268038,
+      "database_write": 12.975399993592873,
+      "end_to_end": 51.305800006957725
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 4,
+    "position": 390,
+    "record_index": 598,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 36.73219999473076,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 34.96739998809062,
+    "timing_ms": {
+      "read": 0.35010000283364207,
+      "trust_verification": 0.19019999308511615,
+      "validation": 34.96739998809062,
+      "token_issuance": 0.24599999596830457,
+      "database_write": 0.854300000355579,
+      "end_to_end": 36.717999988468364
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 4,
+    "position": 683,
+    "record_index": 180,
+    "group": "valid_updates",
+    "operation": "student_id",
+    "external_latency_ms": 31.89620000193827,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 21.024300003773533,
+    "timing_ms": {
+      "read": 1.0822000040207058,
+      "trust_verification": 0.49930000386666507,
+      "validation": 21.024300003773533,
+      "token_issuance": 0.5579999997280538,
+      "database_write": 8.549100006348453,
+      "end_to_end": 31.863700001849793
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 5,
+    "position": 717,
+    "record_index": 215,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 31.546099999104626,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 28.539100007037632,
+    "timing_ms": {
+      "read": 0.5964000010862947,
+      "trust_verification": 0.31149999995250255,
+      "validation": 1.5699000068707392,
+      "token_issuance": 0.4391999973449856,
+      "database_write": 28.539100007037632,
+      "end_to_end": 31.517099996563047
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 3,
+    "position": 89,
+    "record_index": 295,
+    "group": "invalid_updates",
+    "operation": "R01",
+    "external_latency_ms": 27.442999999038875,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 16.304699995089322,
+    "timing_ms": {
+      "read": 10.526500002015382,
+      "trust_verification": 0.43039998854510486,
+      "validation": 16.304699995089322,
+      "token_issuance": 0.0,
+      "database_write": 0.0,
+      "end_to_end": 27.416700002504513
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 3,
+    "position": 65,
+    "record_index": 308,
+    "group": "invalid_updates",
+    "operation": "SP02",
+    "external_latency_ms": 26.54979999351781,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 19.976299998234026,
+    "timing_ms": {
+      "read": 19.976299998234026,
+      "trust_verification": 0.571299999137409,
+      "validation": 5.746900002122857,
+      "token_issuance": 0.0,
+      "database_write": 0.0,
+      "end_to_end": 26.511899995966814
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 3,
+    "position": 182,
+    "record_index": 220,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 25.67550000094343,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 13.10860000376124,
+    "timing_ms": {
+      "read": 3.835600000456907,
+      "trust_verification": 0.542300011147745,
+      "validation": 7.090699989930727,
+      "token_issuance": 0.8086000016191974,
+      "database_write": 13.10860000376124,
+      "end_to_end": 25.634399993577972
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 4,
+    "position": 702,
+    "record_index": 141,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 23.506500001531094,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 15.070899986312725,
+    "timing_ms": {
+      "read": 1.6974000027403235,
+      "trust_verification": 0.2848999865818769,
+      "validation": 5.887999999686144,
+      "token_issuance": 0.4099000070709735,
+      "database_write": 15.070899986312725,
+      "end_to_end": 23.472600005334243
+    }
+  },
+  {
+    "model": "M5",
+    "repetition": 1,
+    "position": 874,
+    "record_index": 551,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 21.357800011173822,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 10.65270000253804,
+    "timing_ms": {
+      "read": 10.65270000253804,
+      "trust_verification": 0.564200003282167,
+      "validation": 5.608000006759539,
+      "token_issuance": 0.6367000023601577,
+      "database_write": 3.654499989352189,
+      "end_to_end": 21.319000006769784
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 1,
+    "position": 739,
+    "record_index": 556,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 77.3685000021942,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 39.81509999721311,
+    "timing_ms": {
+      "read": 1.2886000040452927,
+      "trust_verification": 0.450699997600168,
+      "validation": 34.863799999584444,
+      "token_issuance": 0.6955999997444451,
+      "database_write": 39.81509999721311,
+      "end_to_end": 77.32979999855161
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 4,
+    "position": 331,
+    "record_index": 534,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 74.63849999476224,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 70.03919999988284,
+    "timing_ms": {
+      "read": 1.2194000009912997,
+      "trust_verification": 0.4861000052187592,
+      "validation": 2.0342000061646104,
+      "token_issuance": 0.6162999925436452,
+      "database_write": 70.03919999988284,
+      "end_to_end": 74.60819999687374
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 3,
+    "position": 796,
+    "record_index": 174,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 54.95050000899937,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 25.85029999318067,
+    "timing_ms": {
+      "read": 15.037899996968918,
+      "trust_verification": 0.5651999963447452,
+      "validation": 12.612000005901791,
+      "token_issuance": 0.6393999938154593,
+      "database_write": 25.85029999318067,
+      "end_to_end": 54.90709999867249
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 3,
+    "position": 798,
+    "record_index": 616,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 51.17269999755081,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 22.182900007464923,
+    "timing_ms": {
+      "read": 8.033000005525537,
+      "trust_verification": 0.45259999751579016,
+      "validation": 22.182900007464923,
+      "token_issuance": 0.46290000318549573,
+      "database_write": 19.76810001360718,
+      "end_to_end": 51.04590000701137
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 1,
+    "position": 704,
+    "record_index": 415,
+    "group": "valid_updates",
+    "operation": "student_id",
+    "external_latency_ms": 44.230900006368756,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 18.25759999337606,
+    "timing_ms": {
+      "read": 7.8951000032247975,
+      "trust_verification": 0.5539999983739108,
+      "validation": 18.25759999337606,
+      "token_issuance": 0.6330999894998968,
+      "database_write": 16.641800000797957,
+      "end_to_end": 44.19159999815747
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 1,
+    "position": 153,
+    "record_index": 502,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 43.26780000701547,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 29.708700007176958,
+    "timing_ms": {
+      "read": 1.6773999959696084,
+      "trust_verification": 0.5636999994749203,
+      "validation": 10.354600002756342,
+      "token_issuance": 0.681100005749613,
+      "database_write": 29.708700007176958,
+      "end_to_end": 43.22140000294894
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 4,
+    "position": 274,
+    "record_index": 612,
+    "group": "valid_updates",
+    "operation": "club",
+    "external_latency_ms": 43.116100001498125,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 25.333099998533726,
+    "timing_ms": {
+      "read": 1.378200002363883,
+      "trust_verification": 0.3918000002158806,
+      "validation": 15.215399995213374,
+      "token_issuance": 0.5826999986311421,
+      "database_write": 25.333099998533726,
+      "end_to_end": 43.07650000555441
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 4,
+    "position": 264,
+    "record_index": 162,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 38.754299996071495,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 26.75170000293292,
+    "timing_ms": {
+      "read": 0.927200002479367,
+      "trust_verification": 0.3989999968325719,
+      "validation": 26.75170000293292,
+      "token_issuance": 0.4982000100426376,
+      "database_write": 9.97800000186544,
+      "end_to_end": 38.717999996151775
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 3,
+    "position": 109,
+    "record_index": 376,
+    "group": "valid_updates",
+    "operation": "club",
+    "external_latency_ms": 37.508099994738586,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 18.413099998724647,
+    "timing_ms": {
+      "read": 5.617699993308634,
+      "trust_verification": 0.40979999175760895,
+      "validation": 18.413099998724647,
+      "token_issuance": 0.37980001070536673,
+      "database_write": 12.52560000284575,
+      "end_to_end": 37.473400007002056
+    }
+  },
+  {
+    "model": "M5-A",
+    "repetition": 1,
+    "position": 694,
+    "record_index": 59,
+    "group": "valid_updates",
+    "operation": "student_id",
+    "external_latency_ms": 36.70029999921098,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 24.692499995580874,
+    "timing_ms": {
+      "read": 24.692499995580874,
+      "trust_verification": 0.46019999717827886,
+      "validation": 8.314899998367764,
+      "token_issuance": 0.642699989839457,
+      "database_write": 2.2047999955248088,
+      "end_to_end": 36.64649999700487
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 5,
+    "position": 46,
+    "record_index": 779,
+    "group": "invalid_updates",
+    "operation": "SP02",
+    "external_latency_ms": 2490.701700007776,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 2487.613599994802,
+    "timing_ms": {
+      "read": 2487.613599994802,
+      "trust_verification": 0.5020000098738819,
+      "validation": 2.325199995539151,
+      "token_issuance": 0.0,
+      "database_write": 0.0,
+      "end_to_end": 2490.66650000168
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 2,
+    "position": 629,
+    "record_index": 903,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 54.73639999399893,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 25.92939999885857,
+    "timing_ms": {
+      "read": 8.731299996725284,
+      "trust_verification": 0.4989000008208677,
+      "validation": 18.695200007641688,
+      "token_issuance": 0.6345000001601875,
+      "database_write": 25.92939999885857,
+      "end_to_end": 54.690700009814464
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 4,
+    "position": 224,
+    "record_index": 744,
+    "group": "valid_updates",
+    "operation": "credits",
+    "external_latency_ms": 51.27789999824017,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 47.50219998823013,
+    "timing_ms": {
+      "read": 0.941699996474199,
+      "trust_verification": 0.27999999292660505,
+      "validation": 1.8390000041108578,
+      "token_issuance": 0.5652999971061945,
+      "database_write": 47.50219998823013,
+      "end_to_end": 51.25950000365265
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 4,
+    "position": 672,
+    "record_index": 672,
+    "group": "valid_updates",
+    "operation": "club",
+    "external_latency_ms": 44.531799998367205,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 21.57660000375472,
+    "timing_ms": {
+      "read": 14.481000005616806,
+      "trust_verification": 0.4996000061510131,
+      "validation": 21.57660000375472,
+      "token_issuance": 0.5788999987998977,
+      "database_write": 7.164099995861761,
+      "end_to_end": 44.491999986348674
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 3,
+    "position": 646,
+    "record_index": 321,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 40.8268000028329,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 20.8485000039218,
+    "timing_ms": {
+      "read": 7.153099999413826,
+      "trust_verification": 0.32789999386295676,
+      "validation": 11.94099998974707,
+      "token_issuance": 0.39200000173877925,
+      "database_write": 20.8485000039218,
+      "end_to_end": 40.790700004436076
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 2,
+    "position": 630,
+    "record_index": 188,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 31.331599995610304,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 14.846599995507859,
+    "timing_ms": {
+      "read": 14.846599995507859,
+      "trust_verification": 0.34479999158065766,
+      "validation": 1.9949999987147748,
+      "token_issuance": 0.39909999759402126,
+      "database_write": 13.573600008385256,
+      "end_to_end": 31.29610000178218
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 5,
+    "position": 93,
+    "record_index": 461,
+    "group": "invalid_updates",
+    "operation": "R01",
+    "external_latency_ms": 29.52480000385549,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 26.760900000226684,
+    "timing_ms": {
+      "read": 26.760900000226684,
+      "trust_verification": 0.42529999336693436,
+      "validation": 2.0481999963521957,
+      "token_issuance": 0.0,
+      "database_write": 0.0,
+      "end_to_end": 29.497199997422285
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 3,
+    "position": 645,
+    "record_index": 138,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 28.539799997815862,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 11.999900001683272,
+    "timing_ms": {
+      "read": 7.555999996839091,
+      "trust_verification": 0.4566999996313825,
+      "validation": 11.999900001683272,
+      "token_issuance": 0.5755000020144507,
+      "database_write": 7.700100002693944,
+      "end_to_end": 28.501099994173273
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 4,
+    "position": 0,
+    "record_index": 679,
+    "group": "invalid_updates",
+    "operation": "R02",
+    "external_latency_ms": 26.42310000373982,
+    "dominant_stage": "validation",
+    "dominant_stage_ms": 24.25619999121409,
+    "timing_ms": {
+      "read": 1.5983000048436224,
+      "trust_verification": 0.2808999997796491,
+      "validation": 24.25619999121409,
+      "token_issuance": 0.0,
+      "database_write": 0.0,
+      "end_to_end": 26.39179999823682
+    }
+  },
+  {
+    "model": "M5-B",
+    "repetition": 5,
+    "position": 955,
+    "record_index": 451,
+    "group": "valid_updates",
+    "operation": "birth_year",
+    "external_latency_ms": 26.010200002929196,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 14.472499999101274,
+    "timing_ms": {
+      "read": 1.2157999881310388,
+      "trust_verification": 0.37209999572951347,
+      "validation": 9.189900010824203,
+      "token_issuance": 0.5515999946510419,
+      "database_write": 14.472499999101274,
+      "end_to_end": 25.97319999767933
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 1,
+    "position": 117,
+    "record_index": 832,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 50.96639999828767,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 20.338999995146878,
+    "timing_ms": {
+      "read": 17.432500011636876,
+      "trust_verification": 0.3119000029982999,
+      "validation": 12.352799996733665,
+      "token_issuance": 0.3829000052064657,
+      "database_write": 20.338999995146878,
+      "end_to_end": 50.935899998876266
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 4,
+    "position": 184,
+    "record_index": 561,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 40.85199999099132,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 39.62439998576883,
+    "timing_ms": {
+      "read": 0.35940000088885427,
+      "trust_verification": 0.10429999383632094,
+      "validation": 0.5634999979520217,
+      "token_issuance": 0.13139999646227807,
+      "database_write": 39.62439998576883,
+      "end_to_end": 40.83700000774115
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 4,
+    "position": 649,
+    "record_index": 53,
+    "group": "valid_updates",
+    "operation": "credits",
+    "external_latency_ms": 39.675699998042546,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 20.084200004930608,
+    "timing_ms": {
+      "read": 20.084200004930608,
+      "trust_verification": 0.5170999938854948,
+      "validation": 12.636400002520531,
+      "token_issuance": 0.42919999395962805,
+      "database_write": 5.801699997391552,
+      "end_to_end": 39.64210000413004
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 2,
+    "position": 608,
+    "record_index": 149,
+    "group": "valid_updates",
+    "operation": "credits",
+    "external_latency_ms": 39.36070000054315,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 32.25489999749698,
+    "timing_ms": {
+      "read": 1.3464999938150868,
+      "trust_verification": 0.48380000225733966,
+      "validation": 4.352799995103851,
+      "token_issuance": 0.6348000024445355,
+      "database_write": 32.25489999749698,
+      "end_to_end": 39.31110000121407
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 3,
+    "position": 701,
+    "record_index": 391,
+    "group": "valid_updates",
+    "operation": "club",
+    "external_latency_ms": 37.08069999993313,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 15.157000001636334,
+    "timing_ms": {
+      "read": 8.344599991687573,
+      "trust_verification": 0.31460000900551677,
+      "validation": 12.703500004136004,
+      "token_issuance": 0.39570000080857426,
+      "database_write": 15.157000001636334,
+      "end_to_end": 37.0487000036519
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 1,
+    "position": 760,
+    "record_index": 738,
+    "group": "valid_updates",
+    "operation": "scores",
+    "external_latency_ms": 37.038499998743646,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 24.174300007871352,
+    "timing_ms": {
+      "read": 24.174300007871352,
+      "trust_verification": 0.5333000008249655,
+      "validation": 9.644999998272397,
+      "token_issuance": 0.5583000020124018,
+      "database_write": 1.8952999962493777,
+      "end_to_end": 37.000299998908304
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 4,
+    "position": 664,
+    "record_index": 585,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 35.77970000333153,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 17.926500004250556,
+    "timing_ms": {
+      "read": 9.402700001373887,
+      "trust_verification": 0.32900000223889947,
+      "validation": 7.46800001070369,
+      "token_issuance": 0.4014999867649749,
+      "database_write": 17.926500004250556,
+      "end_to_end": 35.74069999740459
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 3,
+    "position": 1017,
+    "record_index": 493,
+    "group": "valid_updates",
+    "operation": "student_id",
+    "external_latency_ms": 34.37670000130311,
+    "dominant_stage": "database_write",
+    "dominant_stage_ms": 32.64990000752732,
+    "timing_ms": {
+      "read": 0.4496000037761405,
+      "trust_verification": 0.18620000628288835,
+      "validation": 0.752799998736009,
+      "token_issuance": 0.2401999954599887,
+      "database_write": 32.64990000752732,
+      "end_to_end": 34.36190000502393
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 4,
+    "position": 663,
+    "record_index": 392,
+    "group": "valid_updates",
+    "operation": "credits",
+    "external_latency_ms": 32.743500007200055,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 12.97139999223873,
+    "timing_ms": {
+      "read": 12.97139999223873,
+      "trust_verification": 0.4496999899856746,
+      "validation": 5.791699994006194,
+      "token_issuance": 0.5892000044696033,
+      "database_write": 12.715500008198433,
+      "end_to_end": 32.70080000220332
+    }
+  },
+  {
+    "model": "M5-OPT",
+    "repetition": 2,
+    "position": 596,
+    "record_index": 49,
+    "group": "valid_updates",
+    "operation": "course_names",
+    "external_latency_ms": 31.12430000328459,
+    "dominant_stage": "read",
+    "dominant_stage_ms": 19.06740000413265,
+    "timing_ms": {
+      "read": 19.06740000413265,
+      "trust_verification": 0.480500006233342,
+      "validation": 8.101400002487935,
+      "token_issuance": 0.8505000005243346,
+      "database_write": 2.3861000081524253,
+      "end_to_end": 31.06839999963995
+    }
+  }
+]

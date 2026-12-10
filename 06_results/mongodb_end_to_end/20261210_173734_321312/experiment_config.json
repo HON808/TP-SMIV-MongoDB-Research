@@ -1,0 +1,90 @@
+{
+  "run_id": "20261210_173734_321312",
+  "seed": 42,
+  "mongodb_version": "8.0.40",
+  "models": [
+    "M2-H",
+    "M3-H",
+    "M4",
+    "M5",
+    "M5-A",
+    "M5-B",
+    "M5-OPT"
+  ],
+  "repetitions": 5,
+  "warmup_per_model_per_run": 100,
+  "initial_documents": 1000,
+  "operations_per_run": 1100,
+  "total_measured_operations": 38500,
+  "native_validation": true,
+  "unique_index": true,
+  "revision_control": true,
+  "database_io_included": true,
+  "workload_order": "invalid first, valid second",
+  "model_orders": [
+    {
+      "repetition": 1,
+      "model_order": [
+        "M2-H",
+        "M3-H",
+        "M4",
+        "M5",
+        "M5-A",
+        "M5-B",
+        "M5-OPT"
+      ]
+    },
+    {
+      "repetition": 2,
+      "model_order": [
+        "M3-H",
+        "M4",
+        "M5",
+        "M5-A",
+        "M5-B",
+        "M5-OPT",
+        "M2-H"
+      ]
+    },
+    {
+      "repetition": 3,
+      "model_order": [
+        "M4",
+        "M5",
+        "M5-A",
+        "M5-B",
+        "M5-OPT",
+        "M2-H",
+        "M3-H"
+      ]
+    },
+    {
+      "repetition": 4,
+      "model_order": [
+        "M5",
+        "M5-A",
+        "M5-B",
+        "M5-OPT",
+        "M2-H",
+        "M3-H",
+        "M4"
+      ]
+    },
+    {
+      "repetition": 5,
+      "model_order": [
+        "M5-A",
+        "M5-B",
+        "M5-OPT",
+        "M2-H",
+        "M3-H",
+        "M4",
+        "M5"
+      ]
+    }
+  ],
+  "storage_verification_in_timing": false,
+  "collection_reset_in_timing": false,
+  "native_baseline_hmac": false,
+  "correctness_errors": 0
+}
