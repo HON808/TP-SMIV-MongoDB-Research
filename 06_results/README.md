@@ -71,7 +71,7 @@ They are not all required for the main research report.
 
 ## 4. Exploratory and Unfinished Evaluation
 
-The [Database Scalability](database_scalability/)
+The Exploratory database scalability preparation
 directory contains controlled dataset preparation
 for collection population scalability.
 
@@ -104,3 +104,4 @@ where available.
 
 Refer to the [Main Repository README](../README.md)
 for environment setup and experiment commands.
+
