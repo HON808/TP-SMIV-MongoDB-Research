@@ -36,11 +36,19 @@ def issue(rule, path, message, expected, actual):
     )
 
 
-def course_sections(document):
+def course_sections(document, context):
 
     courses = document.get("courses")
 
-    for category in COURSE_CATEGORIES:
+    profile = context.get("profile")
+
+    categories = (
+        profile.course_categories
+        if profile is not None
+        else COURSE_CATEGORIES
+    )
+
+    for category in categories:
 
         section = (
             courses.get(category)
@@ -55,7 +63,7 @@ def check_r01(document, rule, context):
 
     errors = []
 
-    for path, section in course_sections(document):
+    for path, section in course_sections(document, context):
 
         value = (
             section.get("secScore")
@@ -95,7 +103,7 @@ def check_r03(document, rule, context):
 
     errors = []
 
-    for path, section in course_sections(document):
+    for path, section in course_sections(document, context):
 
         scores = (
             section.get("scores")
@@ -134,7 +142,7 @@ def check_r04(document, rule, context):
 
     errors = []
 
-    for path, section in course_sections(document):
+    for path, section in course_sections(document, context):
 
         if not isinstance(section, dict):
             continue
@@ -210,7 +218,7 @@ def check_r06(document, rule, context):
 
     errors = []
 
-    for path, section in course_sections(document):
+    for path, section in course_sections(document, context):
 
         credits = (
             section.get("credits")
@@ -249,7 +257,7 @@ def check_r07(document, rule, context):
 
     errors = []
 
-    for path, section in course_sections(document):
+    for path, section in course_sections(document, context):
 
         if not isinstance(section, dict):
 
@@ -357,3 +365,5 @@ RULE_HANDLERS = {
     "R09": check_r09,
     "R10": check_r10
 }
+
+

@@ -4,6 +4,7 @@ from rule_registry import get_active_rules
 from validation_rules import RULE_HANDLERS
 from error_report import ValidationReport
 from schema_profiler import get_profile
+from profile_constraints import check_profile_constraints
 
 
 class SchemaAwareValidator:
@@ -32,7 +33,7 @@ class SchemaAwareValidator:
 
         profile = get_profile(profile_id)
 
-        violations = []
+        violations = check_profile_constraints(document, profile)
         executed_rules = []
 
         context = {
@@ -62,3 +63,4 @@ class SchemaAwareValidator:
             violations=violations,
             validation_time_ms=elapsed
         )
+

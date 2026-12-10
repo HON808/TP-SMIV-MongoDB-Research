@@ -1,0 +1,338 @@
+[
+  {
+    "test": "Valid P01",
+    "profile": "P01",
+    "expected_valid": true,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": true,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 0,
+      "violations": [],
+      "validation_time_ms": 1.138599996920675
+    }
+  },
+  {
+    "test": "Valid P02",
+    "profile": "P02",
+    "expected_valid": true,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": true,
+      "rules_executed": 7,
+      "executed_rules": [
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09"
+      ],
+      "violation_count": 0,
+      "violations": [],
+      "validation_time_ms": 0.1402000052621588
+    }
+  },
+  {
+    "test": "Valid P03",
+    "profile": "P03",
+    "expected_valid": true,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": true,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 0,
+      "violations": [],
+      "validation_time_ms": 0.0518000015290454
+    }
+  },
+  {
+    "test": "P01 missing club",
+    "profile": "P01",
+    "expected_valid": false,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 2,
+      "violations": [
+        {
+          "rule_id": "SP01",
+          "layer": "Schema",
+          "field_path": "club",
+          "message": "Required profile field missing",
+          "expected": "Field must exist",
+          "actual": null
+        },
+        {
+          "rule_id": "R02",
+          "layer": "Structural",
+          "field_path": "club",
+          "message": "Required field is missing",
+          "expected": "Field must exist",
+          "actual": null
+        }
+      ],
+      "validation_time_ms": 0.08800000068731606
+    }
+  },
+  {
+    "test": "P02 forbidden club",
+    "profile": "P02",
+    "expected_valid": false,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": false,
+      "rules_executed": 7,
+      "executed_rules": [
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "SP02",
+          "layer": "Schema",
+          "field_path": "club",
+          "message": "Field not permitted by profile",
+          "expected": "Field must be absent",
+          "actual": [
+            "poetry",
+            "guitar"
+          ]
+        }
+      ],
+      "validation_time_ms": 0.08399999933317304
+    }
+  },
+  {
+    "test": "P03 missing category",
+    "profile": "P03",
+    "expected_valid": false,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 5,
+      "violations": [
+        {
+          "rule_id": "SP04",
+          "layer": "Schema",
+          "field_path": "courses.public compulsory course(Moral Cultivation)",
+          "message": "Required course category missing",
+          "expected": "Course category must exist",
+          "actual": null
+        },
+        {
+          "rule_id": "R01",
+          "layer": "Structural",
+          "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+          "message": "Section score must be numeric",
+          "expected": "Finite numeric value",
+          "actual": null
+        },
+        {
+          "rule_id": "R03",
+          "layer": "Domain",
+          "field_path": "courses.public compulsory course(Moral Cultivation).scores",
+          "message": "Invalid score array",
+          "expected": "Non-empty numeric array",
+          "actual": null
+        },
+        {
+          "rule_id": "R06",
+          "layer": "Domain",
+          "field_path": "courses.public compulsory course(Moral Cultivation).credits",
+          "message": "Invalid credit array",
+          "expected": "Non-empty numeric array",
+          "actual": null
+        },
+        {
+          "rule_id": "R07",
+          "layer": "Semantic",
+          "field_path": "courses.public compulsory course(Moral Cultivation)",
+          "message": "Course section missing or malformed",
+          "expected": "Course object",
+          "actual": null
+        }
+      ],
+      "validation_time_ms": 0.11579999409150332
+    }
+  },
+  {
+    "test": "P03 extra categories",
+    "profile": "P03",
+    "expected_valid": false,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 3,
+      "violations": [
+        {
+          "rule_id": "SP05",
+          "layer": "Schema",
+          "field_path": "courses.Advanced course(Major related)",
+          "message": "Unapproved course category",
+          "expected": "Approved course categories only",
+          "actual": "Advanced course(Major related)"
+        },
+        {
+          "rule_id": "SP05",
+          "layer": "Schema",
+          "field_path": "courses.Basic course(Major related)",
+          "message": "Unapproved course category",
+          "expected": "Approved course categories only",
+          "actual": "Basic course(Major related)"
+        },
+        {
+          "rule_id": "SP05",
+          "layer": "Schema",
+          "field_path": "courses.Experiments and Practice",
+          "message": "Unapproved course category",
+          "expected": "Approved course categories only",
+          "actual": "Experiments and Practice"
+        }
+      ],
+      "validation_time_ms": 0.08290000550914556
+    }
+  },
+  {
+    "test": "P02 incorrect weighted score",
+    "profile": "P02",
+    "expected_valid": false,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": false,
+      "rules_executed": 7,
+      "executed_rules": [
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R04",
+          "layer": "Semantic",
+          "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+          "message": "Incorrect weighted average",
+          "expected": 83.66666666666667,
+          "actual": 73.66666666666667
+        }
+      ],
+      "validation_time_ms": 0.17349999689031392
+    }
+  },
+  {
+    "test": "P03 incorrect weighted score",
+    "profile": "P03",
+    "expected_valid": false,
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R04",
+          "layer": "Semantic",
+          "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+          "message": "Incorrect weighted average",
+          "expected": 83.66666666666667,
+          "actual": 73.66666666666667
+        }
+      ],
+      "validation_time_ms": 0.08189999789465219
+    }
+  },
+  {
+    "test": "Unknown profile",
+    "passed": true
+  }
+]
