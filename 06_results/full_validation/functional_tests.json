@@ -1,0 +1,335 @@
+[
+  {
+    "test": "Valid control",
+    "expected_rule": null,
+    "passed": true,
+    "report": {
+      "student_id": "TEST_0",
+      "valid": true,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 0,
+      "violations": [],
+      "validation_time_ms": 0.8588000055169687
+    }
+  },
+  {
+    "test": "Incorrect data type",
+    "expected_rule": "R01",
+    "passed": true,
+    "report": {
+      "student_id": "TEST_1",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R01",
+          "layer": "Structural",
+          "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+          "message": "Section score must be numeric",
+          "expected": "Finite numeric value",
+          "actual": "85"
+        }
+      ],
+      "validation_time_ms": 0.12519999290816486
+    }
+  },
+  {
+    "test": "Missing club",
+    "expected_rule": "R02",
+    "passed": true,
+    "report": {
+      "student_id": "TEST_2",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R02",
+          "layer": "Structural",
+          "field_path": "club",
+          "message": "Required field is missing",
+          "expected": "Field must exist",
+          "actual": null
+        }
+      ],
+      "validation_time_ms": 0.08789999992586672
+    }
+  },
+  {
+    "test": "Invalid score range",
+    "expected_rule": "R03",
+    "passed": true,
+    "report": {
+      "student_id": "TEST_3",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R03",
+          "layer": "Domain",
+          "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+          "message": "Score outside valid domain",
+          "expected": "Numeric value between 0 and 100",
+          "actual": 105
+        }
+      ],
+      "validation_time_ms": 0.10030000703409314
+    }
+  },
+  {
+    "test": "Wrong weighted average",
+    "expected_rule": "R04",
+    "passed": true,
+    "report": {
+      "student_id": "TEST_4",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R04",
+          "layer": "Semantic",
+          "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+          "message": "Incorrect weighted average",
+          "expected": 83.66666666666667,
+          "actual": 73.66666666666667
+        }
+      ],
+      "validation_time_ms": 0.08329999400302768
+    }
+  },
+  {
+    "test": "Duplicate student ID",
+    "expected_rule": "R05",
+    "passed": true,
+    "report": {
+      "student_id": "SYN0000001",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R05",
+          "layer": "Entity",
+          "field_path": "studentId",
+          "message": "Duplicate student identifier",
+          "expected": "Unique student ID",
+          "actual": "SYN0000001"
+        }
+      ],
+      "validation_time_ms": 0.07920000643935055
+    }
+  },
+  {
+    "test": "Invalid credit",
+    "expected_rule": "R06",
+    "passed": true,
+    "report": {
+      "student_id": "TEST_6",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 2,
+      "violations": [
+        {
+          "rule_id": "R04",
+          "layer": "Semantic",
+          "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+          "message": "Incorrect weighted average",
+          "expected": 88.8,
+          "actual": 83.66666666666667
+        },
+        {
+          "rule_id": "R06",
+          "layer": "Domain",
+          "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+          "message": "Credit must be positive",
+          "expected": "Numeric value greater than zero",
+          "actual": 0
+        }
+      ],
+      "validation_time_ms": 0.11629999789875001
+    }
+  },
+  {
+    "test": "Unequal array lengths",
+    "expected_rule": "R07",
+    "passed": true,
+    "report": {
+      "student_id": "TEST_7",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R07",
+          "layer": "Semantic",
+          "field_path": "courses.public compulsory course(Moral Cultivation)",
+          "message": "Related array lengths do not match",
+          "expected": "Equal non-zero array lengths",
+          "actual": [
+            2,
+            3,
+            3
+          ]
+        }
+      ],
+      "validation_time_ms": 0.11819999781437218
+    }
+  },
+  {
+    "test": "Invalid student ID type",
+    "expected_rule": "R09",
+    "passed": true,
+    "report": {
+      "student_id": 12345,
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R09",
+          "layer": "Structural",
+          "field_path": "studentId",
+          "message": "Invalid student ID type",
+          "expected": "String",
+          "actual": 12345
+        }
+      ],
+      "validation_time_ms": 0.11330000415910035
+    }
+  },
+  {
+    "test": "Invalid club type",
+    "expected_rule": "R10",
+    "passed": true,
+    "report": {
+      "student_id": "TEST_9",
+      "valid": false,
+      "rules_executed": 9,
+      "executed_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R09",
+        "R10"
+      ],
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "R10",
+          "layer": "Structural",
+          "field_path": "club",
+          "message": "Invalid club data type",
+          "expected": "Array of strings",
+          "actual": "guitar"
+        }
+      ],
+      "validation_time_ms": 0.09070000669453293
+    }
+  }
+]
