@@ -1,0 +1,181 @@
+{
+  "profile_id": "P02",
+  "profile_version": 1,
+  "schema_source": "JsonCurer",
+  "schema_sha256": "c10f27d1863621c8b6bc319a1ef3ab0789dde80b0681cd2c5f40ab13ffedb6bc",
+  "schema_compatible": true,
+  "observed_fields": {
+    "studentId": "string",
+    "birth_year": "number",
+    "birth_month": "string",
+    "birth_day": "number",
+    "courses": "object",
+    "courses.Advanced course(Major related)": "object",
+    "courses.Advanced course(Major related).scores": "array",
+    "courses.Advanced course(Major related).scores[]": "number",
+    "courses.Advanced course(Major related).courseNames": "array",
+    "courses.Advanced course(Major related).courseNames[]": "string",
+    "courses.Advanced course(Major related).credits": "array",
+    "courses.Advanced course(Major related).credits[]": "number",
+    "courses.Advanced course(Major related).secScore": "number",
+    "courses.Basic course(Major related)": "object",
+    "courses.Basic course(Major related).scores": "array",
+    "courses.Basic course(Major related).scores[]": "number",
+    "courses.Basic course(Major related).courseNames": "array",
+    "courses.Basic course(Major related).courseNames[]": "string",
+    "courses.Basic course(Major related).credits": "array",
+    "courses.Basic course(Major related).credits[]": "number",
+    "courses.Basic course(Major related).secScore": "number",
+    "courses.Basic course(Mathematics and Science)": "object",
+    "courses.Basic course(Mathematics and Science).scores": "array",
+    "courses.Basic course(Mathematics and Science).scores[]": "number",
+    "courses.Basic course(Mathematics and Science).courseNames": "array",
+    "courses.Basic course(Mathematics and Science).courseNames[]": "string",
+    "courses.Basic course(Mathematics and Science).credits": "array",
+    "courses.Basic course(Mathematics and Science).credits[]": "number",
+    "courses.Basic course(Mathematics and Science).secScore": "number",
+    "courses.Experiments and Practice": "object",
+    "courses.Experiments and Practice.scores": "array",
+    "courses.Experiments and Practice.scores[]": "number",
+    "courses.Experiments and Practice.courseNames": "array",
+    "courses.Experiments and Practice.courseNames[]": "string",
+    "courses.Experiments and Practice.credits": "array",
+    "courses.Experiments and Practice.credits[]": "number",
+    "courses.Experiments and Practice.secScore": "number",
+    "courses.public compulsory course(Foreign Language)": "object",
+    "courses.public compulsory course(Foreign Language).scores": "array",
+    "courses.public compulsory course(Foreign Language).scores[]": "number",
+    "courses.public compulsory course(Foreign Language).courseNames": "array",
+    "courses.public compulsory course(Foreign Language).courseNames[]": "string",
+    "courses.public compulsory course(Foreign Language).credits": "array",
+    "courses.public compulsory course(Foreign Language).credits[]": "number",
+    "courses.public compulsory course(Foreign Language).secScore": "number",
+    "courses.public compulsory course(Moral Cultivation)": "object",
+    "courses.public compulsory course(Moral Cultivation).scores": "array",
+    "courses.public compulsory course(Moral Cultivation).scores[]": "number",
+    "courses.public compulsory course(Moral Cultivation).courseNames": "array",
+    "courses.public compulsory course(Moral Cultivation).courseNames[]": "string",
+    "courses.public compulsory course(Moral Cultivation).credits": "array",
+    "courses.public compulsory course(Moral Cultivation).credits[]": "number",
+    "courses.public compulsory course(Moral Cultivation).secScore": "number",
+    "overall_points": "object",
+    "overall_points.w_avg": "number"
+  },
+  "approved_course_categories": [
+    "public compulsory course(Moral Cultivation)",
+    "public compulsory course(Foreign Language)",
+    "Basic course(Mathematics and Science)",
+    "Basic course(Major related)",
+    "Advanced course(Major related)",
+    "Experiments and Practice"
+  ],
+  "applicable_rules": [
+    "R01",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R09"
+  ],
+  "rule_mappings": [
+    {
+      "rule_id": "R01",
+      "layer": "Structural",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).secScore",
+        "courses.public compulsory course(Foreign Language).secScore",
+        "courses.Basic course(Mathematics and Science).secScore",
+        "courses.Basic course(Major related).secScore",
+        "courses.Advanced course(Major related).secScore",
+        "courses.Experiments and Practice.secScore"
+      ]
+    },
+    {
+      "rule_id": "R03",
+      "layer": "Domain",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).scores[]",
+        "courses.public compulsory course(Foreign Language).scores[]",
+        "courses.Basic course(Mathematics and Science).scores[]",
+        "courses.Basic course(Major related).scores[]",
+        "courses.Advanced course(Major related).scores[]",
+        "courses.Experiments and Practice.scores[]"
+      ]
+    },
+    {
+      "rule_id": "R04",
+      "layer": "Semantic",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).scores[]",
+        "courses.public compulsory course(Moral Cultivation).credits[]",
+        "courses.public compulsory course(Moral Cultivation).secScore",
+        "courses.public compulsory course(Foreign Language).scores[]",
+        "courses.public compulsory course(Foreign Language).credits[]",
+        "courses.public compulsory course(Foreign Language).secScore",
+        "courses.Basic course(Mathematics and Science).scores[]",
+        "courses.Basic course(Mathematics and Science).credits[]",
+        "courses.Basic course(Mathematics and Science).secScore",
+        "courses.Basic course(Major related).scores[]",
+        "courses.Basic course(Major related).credits[]",
+        "courses.Basic course(Major related).secScore",
+        "courses.Advanced course(Major related).scores[]",
+        "courses.Advanced course(Major related).credits[]",
+        "courses.Advanced course(Major related).secScore",
+        "courses.Experiments and Practice.scores[]",
+        "courses.Experiments and Practice.credits[]",
+        "courses.Experiments and Practice.secScore"
+      ]
+    },
+    {
+      "rule_id": "R05",
+      "layer": "Entity",
+      "field_paths": [
+        "studentId"
+      ]
+    },
+    {
+      "rule_id": "R06",
+      "layer": "Domain",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).credits[]",
+        "courses.public compulsory course(Foreign Language).credits[]",
+        "courses.Basic course(Mathematics and Science).credits[]",
+        "courses.Basic course(Major related).credits[]",
+        "courses.Advanced course(Major related).credits[]",
+        "courses.Experiments and Practice.credits[]"
+      ]
+    },
+    {
+      "rule_id": "R07",
+      "layer": "Semantic",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).scores",
+        "courses.public compulsory course(Moral Cultivation).credits",
+        "courses.public compulsory course(Moral Cultivation).courseNames",
+        "courses.public compulsory course(Foreign Language).scores",
+        "courses.public compulsory course(Foreign Language).credits",
+        "courses.public compulsory course(Foreign Language).courseNames",
+        "courses.Basic course(Mathematics and Science).scores",
+        "courses.Basic course(Mathematics and Science).credits",
+        "courses.Basic course(Mathematics and Science).courseNames",
+        "courses.Basic course(Major related).scores",
+        "courses.Basic course(Major related).credits",
+        "courses.Basic course(Major related).courseNames",
+        "courses.Advanced course(Major related).scores",
+        "courses.Advanced course(Major related).credits",
+        "courses.Advanced course(Major related).courseNames",
+        "courses.Experiments and Practice.scores",
+        "courses.Experiments and Practice.credits",
+        "courses.Experiments and Practice.courseNames"
+      ]
+    },
+    {
+      "rule_id": "R09",
+      "layer": "Structural",
+      "field_paths": [
+        "studentId"
+      ]
+    }
+  ]
+}

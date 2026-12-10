@@ -1,0 +1,28 @@
+[
+  {
+    "studentId": "s",
+    "birth_year": "n",
+    "birth_month": "s",
+    "birth_day": "n",
+    "club": [
+      "s"
+    ],
+    "courses": {
+      "Basic course(Mathematics and Science)#;public compulsory course(Foreign Language)#;public compulsory course(Moral Cultivation)": {
+        "scores": [
+          "n"
+        ],
+        "courseNames": [
+          "s"
+        ],
+        "credits": [
+          "n"
+        ],
+        "secScore": "n"
+      }
+    },
+    "overall_points": {
+      "w_avg": "n"
+    }
+  }
+]

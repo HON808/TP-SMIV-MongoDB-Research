@@ -1,0 +1,146 @@
+{
+  "profile_id": "P03",
+  "profile_version": 1,
+  "schema_source": "JsonCurer",
+  "schema_sha256": "2f5a223c72a5c55d1bc01c6ebc26e2bb0a2cb30f2264f09397f282800b662eff",
+  "schema_compatible": true,
+  "observed_fields": {
+    "studentId": "string",
+    "birth_year": "number",
+    "birth_month": "string",
+    "birth_day": "number",
+    "club": "array",
+    "club[]": "string",
+    "courses": "object",
+    "courses.Basic course(Mathematics and Science)": "object",
+    "courses.Basic course(Mathematics and Science).scores": "array",
+    "courses.Basic course(Mathematics and Science).scores[]": "number",
+    "courses.Basic course(Mathematics and Science).courseNames": "array",
+    "courses.Basic course(Mathematics and Science).courseNames[]": "string",
+    "courses.Basic course(Mathematics and Science).credits": "array",
+    "courses.Basic course(Mathematics and Science).credits[]": "number",
+    "courses.Basic course(Mathematics and Science).secScore": "number",
+    "courses.public compulsory course(Foreign Language)": "object",
+    "courses.public compulsory course(Foreign Language).scores": "array",
+    "courses.public compulsory course(Foreign Language).scores[]": "number",
+    "courses.public compulsory course(Foreign Language).courseNames": "array",
+    "courses.public compulsory course(Foreign Language).courseNames[]": "string",
+    "courses.public compulsory course(Foreign Language).credits": "array",
+    "courses.public compulsory course(Foreign Language).credits[]": "number",
+    "courses.public compulsory course(Foreign Language).secScore": "number",
+    "courses.public compulsory course(Moral Cultivation)": "object",
+    "courses.public compulsory course(Moral Cultivation).scores": "array",
+    "courses.public compulsory course(Moral Cultivation).scores[]": "number",
+    "courses.public compulsory course(Moral Cultivation).courseNames": "array",
+    "courses.public compulsory course(Moral Cultivation).courseNames[]": "string",
+    "courses.public compulsory course(Moral Cultivation).credits": "array",
+    "courses.public compulsory course(Moral Cultivation).credits[]": "number",
+    "courses.public compulsory course(Moral Cultivation).secScore": "number",
+    "overall_points": "object",
+    "overall_points.w_avg": "number"
+  },
+  "approved_course_categories": [
+    "public compulsory course(Moral Cultivation)",
+    "public compulsory course(Foreign Language)",
+    "Basic course(Mathematics and Science)"
+  ],
+  "applicable_rules": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R09",
+    "R10"
+  ],
+  "rule_mappings": [
+    {
+      "rule_id": "R01",
+      "layer": "Structural",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).secScore",
+        "courses.public compulsory course(Foreign Language).secScore",
+        "courses.Basic course(Mathematics and Science).secScore"
+      ]
+    },
+    {
+      "rule_id": "R02",
+      "layer": "Structural",
+      "field_paths": [
+        "club"
+      ]
+    },
+    {
+      "rule_id": "R03",
+      "layer": "Domain",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).scores[]",
+        "courses.public compulsory course(Foreign Language).scores[]",
+        "courses.Basic course(Mathematics and Science).scores[]"
+      ]
+    },
+    {
+      "rule_id": "R04",
+      "layer": "Semantic",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).scores[]",
+        "courses.public compulsory course(Moral Cultivation).credits[]",
+        "courses.public compulsory course(Moral Cultivation).secScore",
+        "courses.public compulsory course(Foreign Language).scores[]",
+        "courses.public compulsory course(Foreign Language).credits[]",
+        "courses.public compulsory course(Foreign Language).secScore",
+        "courses.Basic course(Mathematics and Science).scores[]",
+        "courses.Basic course(Mathematics and Science).credits[]",
+        "courses.Basic course(Mathematics and Science).secScore"
+      ]
+    },
+    {
+      "rule_id": "R05",
+      "layer": "Entity",
+      "field_paths": [
+        "studentId"
+      ]
+    },
+    {
+      "rule_id": "R06",
+      "layer": "Domain",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).credits[]",
+        "courses.public compulsory course(Foreign Language).credits[]",
+        "courses.Basic course(Mathematics and Science).credits[]"
+      ]
+    },
+    {
+      "rule_id": "R07",
+      "layer": "Semantic",
+      "field_paths": [
+        "courses.public compulsory course(Moral Cultivation).scores",
+        "courses.public compulsory course(Moral Cultivation).credits",
+        "courses.public compulsory course(Moral Cultivation).courseNames",
+        "courses.public compulsory course(Foreign Language).scores",
+        "courses.public compulsory course(Foreign Language).credits",
+        "courses.public compulsory course(Foreign Language).courseNames",
+        "courses.Basic course(Mathematics and Science).scores",
+        "courses.Basic course(Mathematics and Science).credits",
+        "courses.Basic course(Mathematics and Science).courseNames"
+      ]
+    },
+    {
+      "rule_id": "R09",
+      "layer": "Structural",
+      "field_paths": [
+        "studentId"
+      ]
+    },
+    {
+      "rule_id": "R10",
+      "layer": "Structural",
+      "field_paths": [
+        "club",
+        "club[]"
+      ]
+    }
+  ]
+}
