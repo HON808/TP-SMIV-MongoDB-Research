@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "clean",
+    "documents": 1000,
+    "matching_results": 1000,
+    "accepted_by_m3": 1000,
+    "rejected_by_m3": 0,
+    "equivalence_rate": 1.0,
+    "mismatches": [],
+    "ground_truth_errors": []
+  },
+  {
+    "dataset": "corrupted",
+    "documents": 1000,
+    "matching_results": 1000,
+    "accepted_by_m3": 900,
+    "rejected_by_m3": 100,
+    "equivalence_rate": 1.0,
+    "mismatches": [],
+    "ground_truth_errors": []
+  }
+]
