@@ -1,4 +1,4 @@
-﻿# Experimental Environment
+# Experimental Environment
 
 ## Hardware
 
@@ -32,7 +32,7 @@ See 01\_baseline/requirements.txt.
 
 MongoDB server installation and connection completed.
 
-Native validation implementation is pending.
+Native MongoDB validation and integrated TP-SMIV validation have been implemented and evaluated.
 
 ## MongoDB Configuration
 

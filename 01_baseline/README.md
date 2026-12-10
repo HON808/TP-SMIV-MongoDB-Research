@@ -115,3 +115,20 @@ The original JsonCurer source is available through the pinned Git submodule.
 The automated baseline script is run_baseline.py.
 
 Recorded baseline results are retained in the 06_results directory.
+
+
+## Execution Command
+
+Run from the repository root after installing dependencies:
+
+~~~powershell
+.\.venv\Scripts\python.exe 01_baseline/run_baseline.py
+~~~
+
+The script evaluates both homogeneous synthetic datasets
+using five repetitions per dataset.
+
+Output directory: 06_results/baseline_repeated/
+
+Warning: rerunning the script overwrites existing results
+with the same filenames. Preserve recorded evidence first.
