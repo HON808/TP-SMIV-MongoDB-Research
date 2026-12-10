@@ -1,0 +1,214 @@
+{
+  "total_tests": 27,
+  "passed": 27,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "T01 Valid issued document",
+      "passed": true,
+      "actual": {
+        "trusted": true,
+        "reason": null
+      }
+    },
+    {
+      "test": "T02 Modified student ID",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T03 Modified club",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T04 Nested score modification",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T05 Modified revision",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T06 Modified document identity",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T07 Modified profile",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "profile_changed"
+      }
+    },
+    {
+      "test": "T08 Modified profile version",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "profile_version_changed"
+      }
+    },
+    {
+      "test": "T09 Modified policy",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "policy_changed"
+      }
+    },
+    {
+      "test": "T10 Missing token",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "missing_metadata"
+      }
+    },
+    {
+      "test": "T11 Forged token",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T12 Invalid token type",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "invalid_token_type"
+      }
+    },
+    {
+      "test": "T13 Invalid token length",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "invalid_token_length"
+      }
+    },
+    {
+      "test": "T14 Invalid revision",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "invalid_revision"
+      }
+    },
+    {
+      "test": "T15 Boolean revision",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "invalid_revision"
+      }
+    },
+    {
+      "test": "T16 Different secret key",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T17 Policy upgrade",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "policy_changed"
+      }
+    },
+    {
+      "test": "T18 Reordered document keys",
+      "passed": true,
+      "actual": {
+        "trusted": true,
+        "reason": null
+      }
+    },
+    {
+      "test": "T19 Numeric to Boolean modification",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T20 Added field",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T21 Removed field",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "token_mismatch"
+      }
+    },
+    {
+      "test": "T22 Payload extraction",
+      "passed": true,
+      "actual": "metadata removed"
+    },
+    {
+      "test": "T23 Reject client metadata",
+      "passed": true,
+      "actual": "reserved metadata rejected"
+    },
+    {
+      "test": "T24 Newly issued revision",
+      "passed": true,
+      "actual": {
+        "trusted": true,
+        "reason": null
+      }
+    },
+    {
+      "test": "T25 Token changes after update",
+      "passed": true,
+      "actual": "revision-specific token"
+    },
+    {
+      "test": "T26 BSON round-trip verification",
+      "passed": true,
+      "actual": {
+        "trusted": true,
+        "reason": null
+      }
+    },
+    {
+      "test": "T27 Invalid token characters",
+      "passed": true,
+      "actual": {
+        "trusted": false,
+        "reason": "invalid_token_format"
+      }
+    }
+  ]
+}
