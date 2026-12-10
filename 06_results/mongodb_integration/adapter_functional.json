@@ -1,0 +1,860 @@
+{
+  "run_id": "20261210_172859_229309",
+  "total_tests": 124,
+  "passed": 124,
+  "failed": 0,
+  "models": [
+    "M3-H",
+    "M4",
+    "M5",
+    "M5-A",
+    "M5-B",
+    "M5-OPT"
+  ],
+  "tests": [
+    {
+      "model": "M3-H",
+      "test": "Valid insert P01",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "Valid insert P02",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "Valid insert P03",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "Stored token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M3-H",
+      "test": "Invalid insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "Duplicate insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "Valid club update",
+      "passed": true,
+      "actual": {
+        "status": "ACCEPTED",
+        "mode": "full_update",
+        "rules": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06",
+          "R07",
+          "R09",
+          "R10"
+        ]
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Updated payload persisted",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "model": "M3-H",
+      "test": "Updated token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M3-H",
+      "test": "Invalid semantic update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "Rejected update leaves storage unchanged",
+      "passed": true,
+      "actual": "storage comparison"
+    },
+    {
+      "model": "M3-H",
+      "test": "Duplicate update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "Stale revision rejected",
+      "passed": true,
+      "actual": "REVISION_CONFLICT"
+    },
+    {
+      "model": "M3-H",
+      "test": "Missing document rejected",
+      "passed": true,
+      "actual": "NOT_FOUND"
+    },
+    {
+      "model": "M3-H",
+      "test": "Untrusted state triggers full validation",
+      "passed": true,
+      "actual": {
+        "mode": "full_update",
+        "reason": "token_mismatch",
+        "rules": 9
+      }
+    },
+    {
+      "model": "M3-H",
+      "test": "Fallback restores trusted state",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M3-H",
+      "test": "P02 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "P03 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M3-H",
+      "test": "Client metadata injection rejected",
+      "passed": true,
+      "actual": "reserved metadata"
+    },
+    {
+      "model": "M3-H",
+      "test": "Final document count",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "model": "M4",
+      "test": "Valid insert P01",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M4",
+      "test": "Valid insert P02",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M4",
+      "test": "Valid insert P03",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M4",
+      "test": "Stored token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M4",
+      "test": "Invalid insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M4",
+      "test": "Duplicate insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M4",
+      "test": "Valid club update",
+      "passed": true,
+      "actual": {
+        "status": "ACCEPTED",
+        "mode": "full_update",
+        "rules": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06",
+          "R07",
+          "R09",
+          "R10"
+        ]
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Updated payload persisted",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "model": "M4",
+      "test": "Updated token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M4",
+      "test": "Invalid semantic update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M4",
+      "test": "Rejected update leaves storage unchanged",
+      "passed": true,
+      "actual": "storage comparison"
+    },
+    {
+      "model": "M4",
+      "test": "Duplicate update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M4",
+      "test": "Stale revision rejected",
+      "passed": true,
+      "actual": "REVISION_CONFLICT"
+    },
+    {
+      "model": "M4",
+      "test": "Missing document rejected",
+      "passed": true,
+      "actual": "NOT_FOUND"
+    },
+    {
+      "model": "M4",
+      "test": "Untrusted state triggers full validation",
+      "passed": true,
+      "actual": {
+        "mode": "full_update",
+        "reason": "token_mismatch",
+        "rules": 9
+      }
+    },
+    {
+      "model": "M4",
+      "test": "Fallback restores trusted state",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M4",
+      "test": "P02 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M4",
+      "test": "P03 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M4",
+      "test": "Client metadata injection rejected",
+      "passed": true,
+      "actual": "reserved metadata"
+    },
+    {
+      "model": "M4",
+      "test": "Final document count",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "model": "M5",
+      "test": "Valid insert P01",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5",
+      "test": "Valid insert P02",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5",
+      "test": "Valid insert P03",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5",
+      "test": "Stored token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5",
+      "test": "Invalid insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5",
+      "test": "Duplicate insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5",
+      "test": "Valid club update",
+      "passed": true,
+      "actual": {
+        "status": "ACCEPTED",
+        "mode": "incremental",
+        "rules": [
+          "R02",
+          "R05",
+          "R10"
+        ]
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Updated payload persisted",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "model": "M5",
+      "test": "Updated token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5",
+      "test": "Selective club rule execution",
+      "passed": true,
+      "actual": [
+        "R02",
+        "R05",
+        "R10"
+      ]
+    },
+    {
+      "model": "M5",
+      "test": "Invalid semantic update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5",
+      "test": "Rejected update leaves storage unchanged",
+      "passed": true,
+      "actual": "storage comparison"
+    },
+    {
+      "model": "M5",
+      "test": "Duplicate update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5",
+      "test": "Stale revision rejected",
+      "passed": true,
+      "actual": "REVISION_CONFLICT"
+    },
+    {
+      "model": "M5",
+      "test": "Missing document rejected",
+      "passed": true,
+      "actual": "NOT_FOUND"
+    },
+    {
+      "model": "M5",
+      "test": "Untrusted state triggers full validation",
+      "passed": true,
+      "actual": {
+        "mode": "full_fallback",
+        "reason": "token_mismatch",
+        "rules": 9
+      }
+    },
+    {
+      "model": "M5",
+      "test": "Fallback restores trusted state",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5",
+      "test": "P02 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5",
+      "test": "P03 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5",
+      "test": "Client metadata injection rejected",
+      "passed": true,
+      "actual": "reserved metadata"
+    },
+    {
+      "model": "M5",
+      "test": "Final document count",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "model": "M5-A",
+      "test": "Valid insert P01",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "Valid insert P02",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "Valid insert P03",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "Stored token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-A",
+      "test": "Invalid insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "Duplicate insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "Valid club update",
+      "passed": true,
+      "actual": {
+        "status": "ACCEPTED",
+        "mode": "incremental",
+        "rules": [
+          "R02",
+          "R05",
+          "R10"
+        ]
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Updated payload persisted",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "model": "M5-A",
+      "test": "Updated token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-A",
+      "test": "Selective club rule execution",
+      "passed": true,
+      "actual": [
+        "R02",
+        "R05",
+        "R10"
+      ]
+    },
+    {
+      "model": "M5-A",
+      "test": "Invalid semantic update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "Rejected update leaves storage unchanged",
+      "passed": true,
+      "actual": "storage comparison"
+    },
+    {
+      "model": "M5-A",
+      "test": "Duplicate update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "Stale revision rejected",
+      "passed": true,
+      "actual": "REVISION_CONFLICT"
+    },
+    {
+      "model": "M5-A",
+      "test": "Missing document rejected",
+      "passed": true,
+      "actual": "NOT_FOUND"
+    },
+    {
+      "model": "M5-A",
+      "test": "Untrusted state triggers full validation",
+      "passed": true,
+      "actual": {
+        "mode": "full_fallback",
+        "reason": "token_mismatch",
+        "rules": 9
+      }
+    },
+    {
+      "model": "M5-A",
+      "test": "Fallback restores trusted state",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-A",
+      "test": "P02 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "P03 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-A",
+      "test": "Client metadata injection rejected",
+      "passed": true,
+      "actual": "reserved metadata"
+    },
+    {
+      "model": "M5-A",
+      "test": "Final document count",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "model": "M5-B",
+      "test": "Valid insert P01",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "Valid insert P02",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "Valid insert P03",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "Stored token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-B",
+      "test": "Invalid insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "Duplicate insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "Valid club update",
+      "passed": true,
+      "actual": {
+        "status": "ACCEPTED",
+        "mode": "incremental",
+        "rules": [
+          "R02",
+          "R05",
+          "R10"
+        ]
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Updated payload persisted",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "model": "M5-B",
+      "test": "Updated token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-B",
+      "test": "Selective club rule execution",
+      "passed": true,
+      "actual": [
+        "R02",
+        "R05",
+        "R10"
+      ]
+    },
+    {
+      "model": "M5-B",
+      "test": "Invalid semantic update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "Rejected update leaves storage unchanged",
+      "passed": true,
+      "actual": "storage comparison"
+    },
+    {
+      "model": "M5-B",
+      "test": "Duplicate update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "Stale revision rejected",
+      "passed": true,
+      "actual": "REVISION_CONFLICT"
+    },
+    {
+      "model": "M5-B",
+      "test": "Missing document rejected",
+      "passed": true,
+      "actual": "NOT_FOUND"
+    },
+    {
+      "model": "M5-B",
+      "test": "Untrusted state triggers full validation",
+      "passed": true,
+      "actual": {
+        "mode": "full_fallback",
+        "reason": "token_mismatch",
+        "rules": 9
+      }
+    },
+    {
+      "model": "M5-B",
+      "test": "Fallback restores trusted state",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-B",
+      "test": "P02 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "P03 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-B",
+      "test": "Client metadata injection rejected",
+      "passed": true,
+      "actual": "reserved metadata"
+    },
+    {
+      "model": "M5-B",
+      "test": "Final document count",
+      "passed": true,
+      "actual": 3
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Valid insert P01",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Valid insert P02",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Valid insert P03",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Stored token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Invalid insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Duplicate insert rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Valid club update",
+      "passed": true,
+      "actual": {
+        "status": "ACCEPTED",
+        "mode": "incremental",
+        "rules": [
+          "R02",
+          "R05",
+          "R10"
+        ]
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Updated payload persisted",
+      "passed": true,
+      "actual": 2
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Updated token verified",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Selective club rule execution",
+      "passed": true,
+      "actual": [
+        "R02",
+        "R05",
+        "R10"
+      ]
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Invalid semantic update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Rejected update leaves storage unchanged",
+      "passed": true,
+      "actual": "storage comparison"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Duplicate update rejected",
+      "passed": true,
+      "actual": "APPLICATION_REJECTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Stale revision rejected",
+      "passed": true,
+      "actual": "REVISION_CONFLICT"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Missing document rejected",
+      "passed": true,
+      "actual": "NOT_FOUND"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Untrusted state triggers full validation",
+      "passed": true,
+      "actual": {
+        "mode": "full_fallback",
+        "reason": "token_mismatch",
+        "rules": 9
+      }
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Fallback restores trusted state",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "model": "M5-OPT",
+      "test": "P02 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "P03 valid update",
+      "passed": true,
+      "actual": "ACCEPTED"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Client metadata injection rejected",
+      "passed": true,
+      "actual": "reserved metadata"
+    },
+    {
+      "model": "M5-OPT",
+      "test": "Final document count",
+      "passed": true,
+      "actual": 3
+    }
+  ]
+}
