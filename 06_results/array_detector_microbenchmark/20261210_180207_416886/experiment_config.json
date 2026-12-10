@@ -1,0 +1,28 @@
+{
+  "lengths": [
+    10,
+    50,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "positions": [
+    "first",
+    "middle",
+    "last",
+    "unchanged"
+  ],
+  "detectors": [
+    "Original",
+    "Optimized"
+  ],
+  "repetitions": 5,
+  "operations_per_run": 1000,
+  "warmup_per_run": 100,
+  "seed": 42,
+  "measured_operations": 240000,
+  "scope": "Isolated change detection",
+  "database_io": false,
+  "unit": "microseconds"
+}
