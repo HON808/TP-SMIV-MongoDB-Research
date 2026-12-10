@@ -1,0 +1,108 @@
+{
+  "dataset": "corrupted",
+  "collection": "heterogeneous_corrupted_20261210_171927_440233",
+  "submitted": 1000,
+  "accepted": 900,
+  "rejected": 100,
+  "stored_records": 900,
+  "storage_matches": true,
+  "TP": 100,
+  "TN": 900,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "accuracy": 1.0,
+  "mean_latency_ms": 0.6910010998253711,
+  "p95_latency_ms": 1.724000001559034,
+  "batch_time_ms": 776.6286999976728,
+  "throughput_records_sec": 1287.6165920767498,
+  "error_count": 0,
+  "profile_results": {
+    "P03": {
+      "TN": 264,
+      "TP": 36
+    },
+    "P02": {
+      "TN": 270,
+      "TP": 30
+    },
+    "P01": {
+      "TN": 366,
+      "TP": 34
+    }
+  },
+  "rule_results": [
+    {
+      "rule_id": "R01",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "R02",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "R03",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "R04",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "R05",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "R06",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "R07",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "R09",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "SP02",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "rule_id": "SP04",
+      "injected": 10,
+      "rejected": 10,
+      "missed": 0,
+      "detection_rate": 1.0
+    }
+  ]
+}

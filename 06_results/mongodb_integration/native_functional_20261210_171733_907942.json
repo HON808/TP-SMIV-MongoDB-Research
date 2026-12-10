@@ -1,0 +1,158 @@
+{
+  "run_id": "20261210_171733_907942",
+  "mongodb_version": "8.0.40",
+  "collection": "heterogeneous_functional_20261210_171733_907942",
+  "total_tests": 21,
+  "passed": 21,
+  "failed": 0,
+  "stored_records": 3,
+  "results": [
+    {
+      "test": "Valid P01",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "error_code": null,
+      "passed": true
+    },
+    {
+      "test": "Valid P02",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "error_code": null,
+      "passed": true
+    },
+    {
+      "test": "Valid P03",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "error_code": null,
+      "passed": true
+    },
+    {
+      "test": "R01 Incorrect score type",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "R02 Missing club",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "R03 Score exceeds 100",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "R04 Incorrect weighted average",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "R05 Duplicate student ID",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 11000,
+      "passed": true
+    },
+    {
+      "test": "R06 Zero credit",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "R07 Inconsistent arrays",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "R09 Incorrect ID type",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "R10 Incorrect club type",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "SP02 Forbidden club",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "SP03 Invalid courses object",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "SP04 Missing category",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "SP05 Extra category",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "Unknown profile",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "Invalid profile version",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "Invalid revision",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "Invalid validation policy",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    },
+    {
+      "test": "Missing profile metadata",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "error_code": 121,
+      "passed": true
+    }
+  ]
+}
