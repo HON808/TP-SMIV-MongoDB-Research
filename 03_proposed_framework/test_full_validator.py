@@ -125,7 +125,7 @@ for index, (name, document, expected_rule) in enumerate(tests):
     })
 
 output = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "full_validation" / "functional_tests.json"
 )
 

@@ -10,7 +10,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 JSONCURER_ROOT = ROOT / "01_baseline" / "JsonCurer"
 DATA_DIR = ROOT / "02_datasets" / "synthetic"
-RESULT_DIR = ROOT / "06_results" / "baseline_repeated"
+from datetime import datetime
+
+RUN_ID = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
+RESULT_DIR = ROOT / "05_results" / "baseline_reproduction" / RUN_ID
 
 RESULT_DIR.mkdir(parents=True, exist_ok=True)
 

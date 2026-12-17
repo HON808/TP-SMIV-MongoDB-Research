@@ -18,7 +18,7 @@ from schemaSimGen import aggregated_schema
 DATA = ROOT / "02_datasets" / "heterogeneous"
 
 OUTPUT = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "schema_aware" / "jsoncurer_schema_inspection"
 )
 

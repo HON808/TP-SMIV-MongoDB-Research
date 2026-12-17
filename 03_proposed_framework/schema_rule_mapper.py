@@ -9,7 +9,7 @@ from rule_registry import get_active_rules
 ROOT = Path(__file__).resolve().parents[1]
 
 SOURCE = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "schema_aware" /
     "jsoncurer_schema_inspection"
 )

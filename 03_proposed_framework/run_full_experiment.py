@@ -14,7 +14,7 @@ from pymongo import MongoClient, ASCENDING
 ROOT = Path(__file__).resolve().parents[1]
 
 sys.path.insert(
-    0, str(ROOT / "04_mongodb")
+    0, str(ROOT / "03_proposed_framework/mongodb")
 )
 
 from native_validator import build_native_validator
@@ -28,7 +28,7 @@ RUN_ID = datetime.now().strftime(
 )
 
 RESULT_DIR = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "full_validation" / RUN_ID
 )
 

@@ -11,7 +11,7 @@ from pymongo import MongoClient
 ROOT = Path(__file__).resolve().parents[1]
 
 sys.path.insert(
-    0, str(ROOT / "04_mongodb")
+    0, str(ROOT / "03_proposed_framework/mongodb")
 )
 
 from setup_heterogeneous_database import (
@@ -39,7 +39,7 @@ from trusted_validation_state import (
 DATA = ROOT / "02_datasets" / "heterogeneous"
 
 OUTPUT = (
-    ROOT / "06_results"
+    ROOT / "05_results"
     / "mongodb_integration"
     / "adapter_functional.json"
 )

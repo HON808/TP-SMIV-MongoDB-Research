@@ -343,7 +343,7 @@ for test in tests:
 
 
 output = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "optimized_validation" /
     "incremental_functional_tests.json"
 )

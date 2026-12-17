@@ -181,7 +181,7 @@ for name, dataset in [
 
 
 output = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "schema_aware" /
     "compiled_equivalence.json"
 )

@@ -135,7 +135,7 @@ for name, old, new, expected in change_tests:
 
 
 output = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "optimized_validation" /
     "dependency_functional_tests.json"
 )

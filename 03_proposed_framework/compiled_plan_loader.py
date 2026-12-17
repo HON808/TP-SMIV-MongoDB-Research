@@ -18,7 +18,7 @@ PLAN_DIR = (
 )
 
 SCHEMA_DIR = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "schema_aware" /
     "jsoncurer_schema_inspection"
 )

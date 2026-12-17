@@ -1,4 +1,4 @@
-# Baseline Reproduction: JsonCurer
+﻿# Baseline Reproduction: JsonCurer
 
 ## Original Research
 
@@ -81,8 +81,8 @@ Proposed:
 
 ## Experimental Evidence
 
-- ../06_results/baseline/
-- ../06_results/baseline_repeated/
+- ../05_results/baseline/
+- ../05_results/baseline_repeated/
 
 The original JsonCurer implementation remains subject
 to its original licensing terms.
@@ -114,7 +114,7 @@ The original JsonCurer source is available through the pinned Git submodule.
 
 The automated baseline script is run_baseline.py.
 
-Recorded baseline results are retained in the 06_results directory.
+Recorded baseline results are retained in the 05_results directory.
 
 
 ## Execution Command
@@ -128,7 +128,6 @@ Run from the repository root after installing dependencies:
 The script evaluates both homogeneous synthetic datasets
 using five repetitions per dataset.
 
-Output directory: 06_results/baseline_repeated/
+Reproduction output directory: 05_results/baseline_reproduction/<RUN_ID>/
 
-Warning: rerunning the script overwrites existing results
-with the same filenames. Preserve recorded evidence first.
+Each reproduction run uses a unique timestamped output directory. Original results remain in baseline_repeated/.

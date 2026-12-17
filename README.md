@@ -1,4 +1,4 @@
-# TP-SMIV: Schema-Aware Incremental Integrity Validation in MongoDB
+﻿# TP-SMIV: Schema-Aware Incremental Integrity Validation in MongoDB
 
 **Design and Evaluation of a Schema-Aware Incremental Integrity Validation Framework for Nested JSON Documents in MongoDB**
 
@@ -269,35 +269,20 @@ workload.
 
 ```text
 TP-SMIV-MongoDB-Research/
-|
 |-- 01_baseline/
-|   Original JsonCurer and baseline reproduction
-|
 |-- 02_datasets/
-|   Synthetic datasets, schema profiles and ground truth
-|
 |-- 03_proposed_framework/
-|   Core validation framework and functional tests
-|
-|-- 04_mongodb/
-|   MongoDB validation and database integration
-|
-|-- 05_experiments/
-|   Controlled experimental scripts
-|
-|-- 06_results/
-|   Main results and supplementary evidence
-|
-|
-|-- 08_documentation/
-|   Research documentation
-|
+|-- 04_experiments/
+|-- 05_results/
+|-- 06_evidence/
 |-- README.md
 |-- requirements.txt
+|-- .gitignore
+|-- .gitmodules
 ```
 
-See the [Experimental Results Guide](06_results/README.md)
-for the main evidence used in the research report.
+- [Experimental Results](05_results/README.md)
+- [Execution Evidence](06_evidence/README.md)
 
 ## 10. Experimental Environment
 
@@ -338,7 +323,7 @@ git submodule update --init --recursive
 ### Create Python Environment
 
 ```powershell
-python -m venv .venv
+py -3.10 -m venv .venv
 
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 
@@ -356,7 +341,7 @@ mongodb://127.0.0.1:27017
 ```powershell
 Get-Service MongoDB
 
-.\.venv\Scripts\python.exe 04_mongodb/test_connection.py
+.\.venv\Scripts\python.exe 03_proposed_framework/mongodb/test_connection.py
 ```
 
 ## 12. Reproducing Main Experiments
@@ -386,19 +371,19 @@ Run commands from the repository root.
 ### Controlled Ablation Study
 
 ```powershell
-.\.venv\Scripts\python.exe 05_experiments/run_compiled_ablation.py
+.\.venv\Scripts\python.exe 04_experiments/run_compiled_ablation.py
 ```
 
 ### MongoDB End-to-End Benchmark
 
 ```powershell
-.\.venv\Scripts\python.exe 05_experiments/run_mongodb_end_to_end.py
+.\.venv\Scripts\python.exe 04_experiments/run_mongodb_end_to_end.py
 ```
 
 ### Document Complexity Evaluation
 
 ```powershell
-.\.venv\Scripts\python.exe 05_experiments/run_document_complexity.py
+.\.venv\Scripts\python.exe 04_experiments/run_document_complexity.py
 ```
 
 Database benchmarks should be executed using a dedicated
@@ -465,7 +450,55 @@ JsonCurer is retained under its original licensing terms.
 | Schema-Aware Rule Profiling | [SRP](03_proposed_framework/docs/01_Schema_Aware_Rule_Profiling.md) |
 | Nested Field-Path Dependency Index | [NFDI](03_proposed_framework/docs/02_Nested_Field_Path_Dependency_Index.md) |
 | Incremental Multi-Layer Validation | [IMV](03_proposed_framework/docs/03_Incremental_Multi_Layer_Validation.md) |
-| MongoDB Implementation | [Database Guide](04_mongodb/README.md) |
-| Experimental Procedure | [Experiment Guide](05_experiments/README.md) |
-| Experimental Results | [Results Guide](06_results/README.md) |
-| Experimental Environment | [Environment](08_documentation/experimental_environment.md) |
+| MongoDB Implementation | [Database Guide](03_proposed_framework/mongodb/README.md) |
+| Experimental Procedure | [Experiment Guide](04_experiments/README.md) |
+| Experimental Results | [Results Guide](05_results/README.md) |
+
+## Detailed Experimental Environment
+
+# Experimental Environment
+
+## Hardware
+
+* CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+* Physical cores: 4
+* Logical processors: 8
+* RAM: 7.8 GB
+
+## Software
+
+* Operating system: Microsoft Windows 11 Home Single Language
+* OS version: 10.0.26300
+* Architecture: 64-bit
+* Python: Python 3.10.11
+
+## Baseline Configuration
+
+* Framework: JsonCurer
+* Upstream commit: ba735095e381b465df49e8616649c4c5f4d9f0e7
+* Dictionary similarity: 0.5
+* Array similarity: 0.5
+* Repetitions: 5
+* Deployment: Local machine
+* Timing method: time.perf\_counter()
+
+## Dependencies
+
+See 01\_baseline/requirements.txt.
+
+## Database Environment
+
+MongoDB server installation and connection completed.
+
+Native MongoDB validation and integrated TP-SMIV validation have been implemented and evaluated.
+
+## MongoDB Configuration
+
+* MongoDB version: 8.0.40
+* PyMongo version: 4.18.3
+* Deployment: Local MongoDB Community Server
+* Host: 127.0.0.1
+* Port: 27017
+* Connection method: PyMongo
+
+

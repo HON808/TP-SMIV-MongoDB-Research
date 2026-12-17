@@ -131,7 +131,7 @@ print("\nUnknown profile:",
       "PASS" if unknown_rejected else "FAIL")
 
 output = (
-    ROOT / "06_results" /
+    ROOT / "05_results" /
     "schema_aware" / "profile_functional_tests.json"
 )
 

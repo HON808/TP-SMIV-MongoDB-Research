@@ -60,11 +60,11 @@ The earlier schema_aware_validator.py implementation is retained for experimenta
 
 Application validation is integrated with MongoDB native constraints, unique indexes, trusted-state verification and revision-based conditional writes.
 
-See [MongoDB Implementation](../04_mongodb/README.md).
+See [MongoDB Implementation](mongodb/README.md).
 
 ## 6. Experimental Evidence
 
-See the [Experimental Results Guide](../06_results/README.md).
+See the [Experimental Results Guide](../05_results/README.md).
 
 ## 7. Multi-Layer Integrity Rule Registry
 
