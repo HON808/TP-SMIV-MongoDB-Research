@@ -19,7 +19,7 @@ SOURCE = (
 )
 
 OUTPUT = (
-    ROOT / "02_datasets" / "heterogeneous"
+    ROOT / "02_datasets" / "heterogeneous_reproduction"
 )
 
 OUTPUT.mkdir(parents=True, exist_ok=True)

@@ -39,7 +39,7 @@ from trusted_validation_state import (
 DATA = ROOT / "02_datasets" / "heterogeneous"
 
 OUTPUT = (
-    ROOT / "05_results"
+    ROOT / "05_results" / "reproduction_20261218"
     / "mongodb_integration"
     / "adapter_functional.json"
 )

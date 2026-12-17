@@ -1,0 +1,180 @@
+[
+  {
+    "dataset": "clean",
+    "documents": 1000,
+    "accepted": 1000,
+    "rejected": 0,
+    "TP": 0,
+    "FP": 0,
+    "TN": 1000,
+    "FN": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "accuracy": 1.0,
+    "exact_rule_detected": 0,
+    "total_rules_executed": 8400,
+    "profile_results": {
+      "P01": {
+        "documents": 400,
+        "accepted": 400,
+        "rejected": 0,
+        "rules_executed": 3600
+      },
+      "P02": {
+        "documents": 300,
+        "accepted": 300,
+        "rejected": 0,
+        "rules_executed": 2100
+      },
+      "P03": {
+        "documents": 300,
+        "accepted": 300,
+        "rejected": 0,
+        "rules_executed": 2700
+      }
+    },
+    "rule_results": {
+      "R01": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "R02": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "R03": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "R04": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "R05": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "R06": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "R07": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "R09": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "SP02": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      },
+      "SP04": {
+        "injected": 0,
+        "rejected": 0,
+        "exact_rule_detected": 0
+      }
+    },
+    "errors": []
+  },
+  {
+    "dataset": "corrupted",
+    "documents": 1000,
+    "accepted": 900,
+    "rejected": 100,
+    "TP": 100,
+    "FP": 0,
+    "TN": 900,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "exact_rule_detected": 100,
+    "total_rules_executed": 8400,
+    "profile_results": {
+      "P01": {
+        "documents": 400,
+        "accepted": 366,
+        "rejected": 34,
+        "rules_executed": 3600
+      },
+      "P02": {
+        "documents": 300,
+        "accepted": 270,
+        "rejected": 30,
+        "rules_executed": 2100
+      },
+      "P03": {
+        "documents": 300,
+        "accepted": 264,
+        "rejected": 36,
+        "rules_executed": 2700
+      }
+    },
+    "rule_results": {
+      "R01": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "R02": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "R03": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "R04": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "R05": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "R06": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "R07": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "R09": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "SP02": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      },
+      "SP04": {
+        "injected": 10,
+        "rejected": 10,
+        "exact_rule_detected": 10
+      }
+    },
+    "errors": []
+  }
+]

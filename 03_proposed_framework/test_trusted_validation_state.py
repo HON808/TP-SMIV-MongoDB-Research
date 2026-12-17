@@ -15,7 +15,7 @@ from trusted_validation_state import (
 ROOT = Path(__file__).resolve().parents[1]
 
 OUTPUT = (
-    ROOT / "05_results"
+    ROOT / "05_results" / "reproduction_20261218"
     / "mongodb_integration"
     / "trusted_state_functional.json"
 )

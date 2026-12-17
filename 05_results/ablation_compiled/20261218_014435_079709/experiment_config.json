@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "repetitions": 10,
+  "warmup_per_model_per_run": 100,
+  "operations_per_model_per_run": 1100,
+  "models": [
+    "M4",
+    "M5",
+    "M5-A",
+    "M5-B",
+    "M5-OPT"
+  ],
+  "total_measured_operations": 55000,
+  "timing": "external perf_counter_ns",
+  "workload": "fixed snapshot update validation",
+  "database_io_included": false,
+  "correctness_errors": 0,
+  "rule_selection_errors": 0
+}

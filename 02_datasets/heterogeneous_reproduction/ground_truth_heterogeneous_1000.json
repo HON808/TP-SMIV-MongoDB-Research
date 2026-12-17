@@ -1,0 +1,1187 @@
+[
+  {
+    "record_index": 418,
+    "original_studentId": "SYN0000419",
+    "profile_id": "P02",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 75.88888888888889,
+    "injected_value": "75.88888888888889"
+  },
+  {
+    "record_index": 461,
+    "original_studentId": "SYN0000462",
+    "profile_id": "P01",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 82.0,
+    "injected_value": "82.0"
+  },
+  {
+    "record_index": 705,
+    "original_studentId": "SYN0000706",
+    "profile_id": "P01",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 75.2,
+    "injected_value": "75.2"
+  },
+  {
+    "record_index": 608,
+    "original_studentId": "SYN0000609",
+    "profile_id": "P03",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 76.0,
+    "injected_value": "76.0"
+  },
+  {
+    "record_index": 481,
+    "original_studentId": "SYN0000482",
+    "profile_id": "P01",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 79.66666666666667,
+    "injected_value": "79.66666666666667"
+  },
+  {
+    "record_index": 298,
+    "original_studentId": "SYN0000299",
+    "profile_id": "P02",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 81.0,
+    "injected_value": "81.0"
+  },
+  {
+    "record_index": 33,
+    "original_studentId": "SYN0000034",
+    "profile_id": "P02",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 70.0,
+    "injected_value": "70.0"
+  },
+  {
+    "record_index": 237,
+    "original_studentId": "SYN0000238",
+    "profile_id": "P02",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 59.375,
+    "injected_value": "59.375"
+  },
+  {
+    "record_index": 295,
+    "original_studentId": "SYN0000296",
+    "profile_id": "P03",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 81.4,
+    "injected_value": "81.4"
+  },
+  {
+    "record_index": 723,
+    "original_studentId": "SYN0000724",
+    "profile_id": "P01",
+    "rule_id": "R01",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 67.85714285714286,
+    "injected_value": "67.85714285714286"
+  },
+  {
+    "record_index": 421,
+    "original_studentId": "SYN0000422",
+    "profile_id": "P01",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "dancing"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 679,
+    "original_studentId": "SYN0000680",
+    "profile_id": "P03",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "poetry"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 107,
+    "original_studentId": "SYN0000108",
+    "profile_id": "P03",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "poetry"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 358,
+    "original_studentId": "SYN0000359",
+    "profile_id": "P01",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "astronomy"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 394,
+    "original_studentId": "SYN0000395",
+    "profile_id": "P01",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "dancing"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 930,
+    "original_studentId": "SYN0000931",
+    "profile_id": "P03",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "dancing",
+      "photography"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 879,
+    "original_studentId": "SYN0000880",
+    "profile_id": "P01",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "photography",
+      "tennis",
+      "astronomy"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 978,
+    "original_studentId": "SYN0000979",
+    "profile_id": "P01",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "astronomy"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 306,
+    "original_studentId": "SYN0000307",
+    "profile_id": "P01",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "photography"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 638,
+    "original_studentId": "SYN0000639",
+    "profile_id": "P03",
+    "rule_id": "R02",
+    "field_path": "club",
+    "original_value": [
+      "guitar",
+      "astronomy",
+      "tennis"
+    ],
+    "injected_value": null
+  },
+  {
+    "record_index": 119,
+    "original_studentId": "SYN0000120",
+    "profile_id": "P01",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 91,
+    "injected_value": 105
+  },
+  {
+    "record_index": 569,
+    "original_studentId": "SYN0000570",
+    "profile_id": "P01",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 65,
+    "injected_value": 105
+  },
+  {
+    "record_index": 232,
+    "original_studentId": "SYN0000233",
+    "profile_id": "P02",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 69,
+    "injected_value": 105
+  },
+  {
+    "record_index": 677,
+    "original_studentId": "SYN0000678",
+    "profile_id": "P01",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 97,
+    "injected_value": 105
+  },
+  {
+    "record_index": 154,
+    "original_studentId": "SYN0000155",
+    "profile_id": "P02",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 72,
+    "injected_value": 105
+  },
+  {
+    "record_index": 949,
+    "original_studentId": "SYN0000950",
+    "profile_id": "P03",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 84,
+    "injected_value": 105
+  },
+  {
+    "record_index": 275,
+    "original_studentId": "SYN0000276",
+    "profile_id": "P01",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 93,
+    "injected_value": 105
+  },
+  {
+    "record_index": 863,
+    "original_studentId": "SYN0000864",
+    "profile_id": "P01",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 52,
+    "injected_value": 105
+  },
+  {
+    "record_index": 147,
+    "original_studentId": "SYN0000148",
+    "profile_id": "P01",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 81,
+    "injected_value": 105
+  },
+  {
+    "record_index": 74,
+    "original_studentId": "SYN0000075",
+    "profile_id": "P02",
+    "rule_id": "R03",
+    "field_path": "courses.public compulsory course(Moral Cultivation).scores[0]",
+    "original_value": 64,
+    "injected_value": 105
+  },
+  {
+    "record_index": 62,
+    "original_studentId": "SYN0000063",
+    "profile_id": "P02",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 64.0,
+    "injected_value": 54.0
+  },
+  {
+    "record_index": 175,
+    "original_studentId": "SYN0000176",
+    "profile_id": "P03",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 77.83333333333333,
+    "injected_value": 67.83333333333333
+  },
+  {
+    "record_index": 836,
+    "original_studentId": "SYN0000837",
+    "profile_id": "P01",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 62.333333333333336,
+    "injected_value": 52.333333333333336
+  },
+  {
+    "record_index": 326,
+    "original_studentId": "SYN0000327",
+    "profile_id": "P03",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 80.71428571428571,
+    "injected_value": 70.71428571428571
+  },
+  {
+    "record_index": 629,
+    "original_studentId": "SYN0000630",
+    "profile_id": "P03",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 63.25,
+    "injected_value": 53.25
+  },
+  {
+    "record_index": 791,
+    "original_studentId": "SYN0000792",
+    "profile_id": "P03",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 80.57142857142857,
+    "injected_value": 70.57142857142857
+  },
+  {
+    "record_index": 870,
+    "original_studentId": "SYN0000871",
+    "profile_id": "P01",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 73.71428571428571,
+    "injected_value": 63.71428571428571
+  },
+  {
+    "record_index": 601,
+    "original_studentId": "SYN0000602",
+    "profile_id": "P01",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 81.6,
+    "injected_value": 71.6
+  },
+  {
+    "record_index": 972,
+    "original_studentId": "SYN0000973",
+    "profile_id": "P03",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 78.0,
+    "injected_value": 68.0
+  },
+  {
+    "record_index": 307,
+    "original_studentId": "SYN0000308",
+    "profile_id": "P03",
+    "rule_id": "R04",
+    "field_path": "courses.public compulsory course(Moral Cultivation).secScore",
+    "original_value": 55.25,
+    "injected_value": 45.25
+  },
+  {
+    "record_index": 470,
+    "original_studentId": "SYN0000471",
+    "profile_id": "P03",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000471",
+    "injected_value": "SYN0000001"
+  },
+  {
+    "record_index": 132,
+    "original_studentId": "SYN0000133",
+    "profile_id": "P03",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000133",
+    "injected_value": "SYN0000002"
+  },
+  {
+    "record_index": 501,
+    "original_studentId": "SYN0000502",
+    "profile_id": "P02",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000502",
+    "injected_value": "SYN0000003"
+  },
+  {
+    "record_index": 736,
+    "original_studentId": "SYN0000737",
+    "profile_id": "P01",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000737",
+    "injected_value": "SYN0000004"
+  },
+  {
+    "record_index": 327,
+    "original_studentId": "SYN0000328",
+    "profile_id": "P02",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000328",
+    "injected_value": "SYN0000005"
+  },
+  {
+    "record_index": 747,
+    "original_studentId": "SYN0000748",
+    "profile_id": "P03",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000748",
+    "injected_value": "SYN0000006"
+  },
+  {
+    "record_index": 432,
+    "original_studentId": "SYN0000433",
+    "profile_id": "P03",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000433",
+    "injected_value": "SYN0000007"
+  },
+  {
+    "record_index": 289,
+    "original_studentId": "SYN0000290",
+    "profile_id": "P03",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000290",
+    "injected_value": "SYN0000008"
+  },
+  {
+    "record_index": 534,
+    "original_studentId": "SYN0000535",
+    "profile_id": "P01",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000535",
+    "injected_value": "SYN0000009"
+  },
+  {
+    "record_index": 575,
+    "original_studentId": "SYN0000576",
+    "profile_id": "P01",
+    "rule_id": "R05",
+    "field_path": "studentId",
+    "original_value": "SYN0000576",
+    "injected_value": "SYN0000010"
+  },
+  {
+    "record_index": 533,
+    "original_studentId": "SYN0000534",
+    "profile_id": "P03",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 2,
+    "injected_value": 0
+  },
+  {
+    "record_index": 474,
+    "original_studentId": "SYN0000475",
+    "profile_id": "P01",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 1,
+    "injected_value": 0
+  },
+  {
+    "record_index": 85,
+    "original_studentId": "SYN0000086",
+    "profile_id": "P03",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 4,
+    "injected_value": 0
+  },
+  {
+    "record_index": 647,
+    "original_studentId": "SYN0000648",
+    "profile_id": "P01",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 4,
+    "injected_value": 0
+  },
+  {
+    "record_index": 41,
+    "original_studentId": "SYN0000042",
+    "profile_id": "P01",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 4,
+    "injected_value": 0
+  },
+  {
+    "record_index": 958,
+    "original_studentId": "SYN0000959",
+    "profile_id": "P01",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 2,
+    "injected_value": 0
+  },
+  {
+    "record_index": 467,
+    "original_studentId": "SYN0000468",
+    "profile_id": "P03",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 2,
+    "injected_value": 0
+  },
+  {
+    "record_index": 794,
+    "original_studentId": "SYN0000795",
+    "profile_id": "P02",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 1,
+    "injected_value": 0
+  },
+  {
+    "record_index": 349,
+    "original_studentId": "SYN0000350",
+    "profile_id": "P03",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 4,
+    "injected_value": 0
+  },
+  {
+    "record_index": 653,
+    "original_studentId": "SYN0000654",
+    "profile_id": "P01",
+    "rule_id": "R06",
+    "field_path": "courses.public compulsory course(Moral Cultivation).credits[0]",
+    "original_value": 4,
+    "injected_value": 0
+  },
+  {
+    "record_index": 269,
+    "original_studentId": "SYN0000270",
+    "profile_id": "P02",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 26,
+    "original_studentId": "SYN0000027",
+    "profile_id": "P02",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 98,
+    "original_studentId": "SYN0000099",
+    "profile_id": "P01",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 247,
+    "original_studentId": "SYN0000248",
+    "profile_id": "P02",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 738,
+    "original_studentId": "SYN0000739",
+    "profile_id": "P01",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 911,
+    "original_studentId": "SYN0000912",
+    "profile_id": "P01",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 937,
+    "original_studentId": "SYN0000938",
+    "profile_id": "P02",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 628,
+    "original_studentId": "SYN0000629",
+    "profile_id": "P02",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 642,
+    "original_studentId": "SYN0000643",
+    "profile_id": "P02",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 21,
+    "original_studentId": "SYN0000022",
+    "profile_id": "P03",
+    "rule_id": "R07",
+    "field_path": "courses.public compulsory course(Moral Cultivation).courseNames",
+    "original_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2",
+      "Synthetic course 1-3"
+    ],
+    "injected_value": [
+      "Synthetic course 1-1",
+      "Synthetic course 1-2"
+    ]
+  },
+  {
+    "record_index": 843,
+    "original_studentId": "SYN0000844",
+    "profile_id": "P03",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000844",
+    "injected_value": 900843
+  },
+  {
+    "record_index": 744,
+    "original_studentId": "SYN0000745",
+    "profile_id": "P03",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000745",
+    "injected_value": 900744
+  },
+  {
+    "record_index": 904,
+    "original_studentId": "SYN0000905",
+    "profile_id": "P01",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000905",
+    "injected_value": 900904
+  },
+  {
+    "record_index": 296,
+    "original_studentId": "SYN0000297",
+    "profile_id": "P01",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000297",
+    "injected_value": 900296
+  },
+  {
+    "record_index": 636,
+    "original_studentId": "SYN0000637",
+    "profile_id": "P02",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000637",
+    "injected_value": 900636
+  },
+  {
+    "record_index": 45,
+    "original_studentId": "SYN0000046",
+    "profile_id": "P03",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000046",
+    "injected_value": 900045
+  },
+  {
+    "record_index": 841,
+    "original_studentId": "SYN0000842",
+    "profile_id": "P01",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000842",
+    "injected_value": 900841
+  },
+  {
+    "record_index": 833,
+    "original_studentId": "SYN0000834",
+    "profile_id": "P02",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000834",
+    "injected_value": 900833
+  },
+  {
+    "record_index": 193,
+    "original_studentId": "SYN0000194",
+    "profile_id": "P02",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000194",
+    "injected_value": 900193
+  },
+  {
+    "record_index": 519,
+    "original_studentId": "SYN0000520",
+    "profile_id": "P01",
+    "rule_id": "R09",
+    "field_path": "studentId",
+    "original_value": "SYN0000520",
+    "injected_value": 900519
+  },
+  {
+    "record_index": 932,
+    "original_studentId": "SYN0000933",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 784,
+    "original_studentId": "SYN0000785",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 491,
+    "original_studentId": "SYN0000492",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 308,
+    "original_studentId": "SYN0000309",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 779,
+    "original_studentId": "SYN0000780",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 882,
+    "original_studentId": "SYN0000883",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 160,
+    "original_studentId": "SYN0000161",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 845,
+    "original_studentId": "SYN0000846",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 621,
+    "original_studentId": "SYN0000622",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 733,
+    "original_studentId": "SYN0000734",
+    "profile_id": "P02",
+    "rule_id": "SP02",
+    "field_path": "club",
+    "original_value": null,
+    "injected_value": [
+      "guitar"
+    ]
+  },
+  {
+    "record_index": 660,
+    "original_studentId": "SYN0000661",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        77,
+        100,
+        92
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        4,
+        1,
+        4
+      ],
+      "secScore": 86.22222222222223
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 635,
+    "original_studentId": "SYN0000636",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        84,
+        93,
+        51
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        1,
+        3,
+        2
+      ],
+      "secScore": 77.5
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 200,
+    "original_studentId": "SYN0000201",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        89,
+        91,
+        53
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        2,
+        1,
+        2
+      ],
+      "secScore": 75.0
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 332,
+    "original_studentId": "SYN0000333",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        62,
+        99,
+        67
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        4,
+        2,
+        2
+      ],
+      "secScore": 72.5
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 655,
+    "original_studentId": "SYN0000656",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        81,
+        63,
+        52
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        1,
+        2,
+        1
+      ],
+      "secScore": 64.75
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 798,
+    "original_studentId": "SYN0000799",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        63,
+        54,
+        61
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        4,
+        2,
+        3
+      ],
+      "secScore": 60.333333333333336
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 917,
+    "original_studentId": "SYN0000918",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        100,
+        73,
+        66
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        4,
+        1,
+        4
+      ],
+      "secScore": 81.88888888888889
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 573,
+    "original_studentId": "SYN0000574",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        94,
+        63,
+        61
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        3,
+        3,
+        3
+      ],
+      "secScore": 72.66666666666667
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 786,
+    "original_studentId": "SYN0000787",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        50,
+        57,
+        60
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        4,
+        4,
+        2
+      ],
+      "secScore": 54.8
+    },
+    "injected_value": null
+  },
+  {
+    "record_index": 76,
+    "original_studentId": "SYN0000077",
+    "profile_id": "P03",
+    "rule_id": "SP04",
+    "field_path": "courses.public compulsory course(Moral Cultivation)",
+    "original_value": {
+      "scores": [
+        94,
+        80,
+        76
+      ],
+      "courseNames": [
+        "Synthetic course 1-1",
+        "Synthetic course 1-2",
+        "Synthetic course 1-3"
+      ],
+      "credits": [
+        2,
+        1,
+        2
+      ],
+      "secScore": 84.0
+    },
+    "injected_value": null
+  }
+]

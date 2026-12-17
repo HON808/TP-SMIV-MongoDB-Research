@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "factors": [
+    1,
+    5,
+    10,
+    25,
+    50
+  ],
+  "scenarios": [
+    "U1_metadata",
+    "U2_club",
+    "U3_course_name",
+    "U4_score",
+    "U5_broad"
+  ],
+  "models": [
+    "M4",
+    "M5",
+    "M5-B",
+    "M5-OPT"
+  ],
+  "repetitions": 5,
+  "warmup_per_model_condition_run": 20,
+  "operations_per_run": 120,
+  "measured_operations": 60000,
+  "scope": "Application-only valid updates",
+  "uniqueness": "Fixed in-memory ID snapshot",
+  "database_io": false,
+  "trusted_token_overhead": false,
+  "document_generation_timed": false,
+  "array_change_position": "First element",
+  "profile_mix_U2": {
+    "P01": 60,
+    "P03": 60
+  },
+  "profile_mix_other": {
+    "P01": 40,
+    "P02": 40,
+    "P03": 40
+  }
+}

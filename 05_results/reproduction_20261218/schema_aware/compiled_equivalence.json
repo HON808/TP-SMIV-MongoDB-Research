@@ -1,0 +1,28 @@
+[
+  {
+    "dataset": "clean",
+    "documents": 1000,
+    "matching_results": 1000,
+    "equivalence_rate": 1.0,
+    "m3_rule_dispatches": 9000,
+    "m4_rule_dispatches": 8400,
+    "m3_rule_executions": 8400,
+    "m4_rule_executions": 8400,
+    "m3_skipped_rules": 600,
+    "dispatch_reduction_percent": 6.666666666666665,
+    "errors": []
+  },
+  {
+    "dataset": "corrupted",
+    "documents": 1000,
+    "matching_results": 1000,
+    "equivalence_rate": 1.0,
+    "m3_rule_dispatches": 9000,
+    "m4_rule_dispatches": 8400,
+    "m3_rule_executions": 8400,
+    "m4_rule_executions": 8400,
+    "m3_skipped_rules": 600,
+    "dispatch_reduction_percent": 6.666666666666665,
+    "errors": []
+  }
+]

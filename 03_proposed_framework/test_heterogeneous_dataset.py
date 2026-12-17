@@ -268,7 +268,7 @@ for name, dataset in [
 
 
 output = (
-    ROOT / "05_results" /
+    ROOT / "05_results" / "reproduction_20261218" /
     "schema_aware" / "heterogeneous_correctness.json"
 )
 
