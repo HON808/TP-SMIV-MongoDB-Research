@@ -22,7 +22,7 @@ DATA_DIR = ROOT / "02_datasets" / "synthetic"
 RUN_ID = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
 
 RESULT_DIR = (
-    ROOT / "05_results" /
+    ROOT / "05_results" / "reproduction_runs" /
     "native_mongodb" / RUN_ID
 )
 
@@ -447,3 +447,4 @@ try:
 finally:
 
     client.close()
+

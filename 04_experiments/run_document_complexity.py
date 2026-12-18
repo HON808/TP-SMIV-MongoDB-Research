@@ -25,7 +25,7 @@ from optimized_incremental_validator import OptimizedIncrementalValidator
 DATA = ROOT / "02_datasets" / "heterogeneous"
 
 OUTPUT = (
-    ROOT / "05_results" / "document_complexity"
+    ROOT / "05_results" / "reproduction_runs" / "document_complexity"
     / datetime.now().strftime("%Y%m%d_%H%M%S_%f")
 )
 
@@ -785,3 +785,4 @@ if len(raw) != 60000 or errors:
     raise SystemExit(1)
 
 print("Complexity benchmark completed successfully")
+

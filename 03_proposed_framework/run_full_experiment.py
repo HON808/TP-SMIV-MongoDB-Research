@@ -28,7 +28,7 @@ RUN_ID = datetime.now().strftime(
 )
 
 RESULT_DIR = (
-    ROOT / "05_results" /
+    ROOT / "05_results" / "reproduction_runs" /
     "full_validation" / RUN_ID
 )
 
@@ -456,3 +456,4 @@ try:
 finally:
 
     client.close()
+

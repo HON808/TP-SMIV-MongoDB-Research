@@ -51,7 +51,7 @@ RUN_ID = datetime.now().strftime(
 )
 
 OUTPUT = (
-    ROOT / "05_results" /
+    ROOT / "05_results" / "reproduction_runs" /
     "mongodb_end_to_end" / RUN_ID
 )
 
@@ -775,3 +775,4 @@ if errors:
     raise SystemExit(1)
 
 print("End-to-end benchmark completed successfully")
+

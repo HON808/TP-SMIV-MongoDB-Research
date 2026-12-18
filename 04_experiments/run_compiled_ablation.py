@@ -34,7 +34,7 @@ RUN_ID = datetime.now().strftime(
 )
 
 OUTPUT = (
-    ROOT / "05_results" / "ablation_compiled" / RUN_ID
+    ROOT / "05_results" / "reproduction_runs" / "ablation_compiled" / RUN_ID
 )
 
 OUTPUT.mkdir(parents=True, exist_ok=True)
@@ -726,4 +726,5 @@ if errors or selection_errors:
     raise SystemExit(1)
 
 print("Controlled ablation experiment completed")
+
 

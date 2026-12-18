@@ -54,12 +54,12 @@ Reproduction date: 18 December 2026
 
 ## Reproduction Result Locations
 
-- [Compiled Ablation](../05_results/ablation_compiled/20261218_014435_079709/)
-- [MongoDB End-to-End](../05_results/mongodb_end_to_end/20261218_014829_748286/)
-- [Document Complexity](../05_results/document_complexity/20261218_021132_609655/)
+- [Compiled Ablation](../05_results/reproduction_20261218/ablation_compiled/20261218_014435_079709/)
+- [MongoDB End-to-End](../05_results/reproduction_20261218/mongodb_end_to_end/20261218_014829_748286/)
+- [Document Complexity](../05_results/reproduction_20261218/document_complexity/20261218_021132_609655/)
 - [Functional and Equivalence Tests](../05_results/reproduction_20261218/)
-- [Full Application Validation](../05_results/full_validation/20261218_013304_477376/)
-- [Native MongoDB Validation](../05_results/native_mongodb/20261218_012924_468210/)
+- [Full Application Validation](../05_results/reproduction_20261218/full_validation/20261218_013304_477376/)
+- [Native MongoDB Validation](../05_results/reproduction_20261218/native_mongodb/20261218_012924_468210/)
 
 The reproduction experiments preserve validation correctness
 while runtime performance measurements may vary.
@@ -68,3 +68,4 @@ The primary report uses the original 10 December 2026 results.
 
 Original research version:
 https://github.com/HON808/TP-SMIV-MongoDB-Research/tree/original-experiments-d9e0234
+

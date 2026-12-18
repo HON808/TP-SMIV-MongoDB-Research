@@ -128,6 +128,7 @@ Run from the repository root after installing dependencies:
 The script evaluates both homogeneous synthetic datasets
 using five repetitions per dataset.
 
-Reproduction output directory: 05_results/baseline_reproduction/<RUN_ID>/
+Reproduction output directory: 05_results/reproduction_runs/baseline_reproduction/<RUN_ID>/
 
 Each reproduction run uses a unique timestamped output directory. Original results remain in baseline_repeated/.
+
